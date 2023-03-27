@@ -19,7 +19,7 @@ Protocols deloyed on alpha-goerli-1
 | Project  | [0x5a8...90e63](https://testnet.starkscan.co/contract/0x5a85cf2c715955a5d8971e01d1d98e04c31d919b6d59824efb32cc72ae90e63)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet-testnet/0x5a85cf2c715955a5d8971e01d1d98e04c31d919b6d59824efb32cc72ae90e63)<br>→ [Aspect](https://testnet.aspect.co/collection/0x5a85cf2c715955a5d8971e01d1d98e04c31d919b6d59824efb32cc72ae90e63) | |
 | Minter   | [~0x160...a0cb0~](https://testnet.starkscan.co/contract/0x1607f07db4c365c374c157d1c894c2b53dd1b59ca5509f9f5821bdd1bfa0cb0)<br>[0x5b5...55a4b](https://testnet.starkscan.co/contract/0x5b5a2148dc173e8c09bab0ab3e8e8d57ad0060621d01a912a8e33f123655a4b) | |
 | Vester   | [0x02c...bc13e9](https://testnet.starkscan.co/contract/0x02c3ec5b82dbfaa0506ad458704098264952bab2983b6eebe5dc40ecaabc13e9) | |
-| Offseter | [[0x4d9...eb26d](https://testnet.starkscan.co/contract/0x4d9fb5c146cc4013da2db5f6bba1a5251f39d34e6364903c4270a6dab5eb26d) | |
+| Offseter | [0x4d9...eb26d](https://testnet.starkscan.co/contract/0x4d9fb5c146cc4013da2db5f6bba1a5251f39d34e6364903c4270a6dab5eb26d) | |
 | Yielder  | [0x058...41e4c](https://testnet.starkscan.co/contract/0x0587a159e5722015608097f0e4f3a94af16a6ed8a8c426e28283aa1db2341e4c) | |
 
 ## 3. Sunset-StarkTest
@@ -29,13 +29,45 @@ Protocols deloyed on alpha-goerli-1
 | Project  | [0x22d...beb31](https://testnet.starkscan.co/contract/0x22ddbb66fabf9ae859de95c499839ff46362128908d5e3d0842368aef8beb31)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet-testnet/0x22ddbb66fabf9ae859de95c499839ff46362128908d5e3d0842368aef8beb31)<br>→ [Aspect](https://testnet.aspect.co/collection/0x22ddbb66fabf9ae859de95c499839ff46362128908d5e3d0842368aef8beb31) | |
 | Minter   | [~0x76e...65b2b~](https://testnet.starkscan.co/contract/0x76e154be16af8ce835310b266b6ad855cdb870b8ae30982cb8805207ae65b2b)<br>[0x5cf...700d7](https://testnet.starkscan.co/contract/0x5cff7a1997a7698f81fca91a842b6fffb595ebf5de5af4688f6456d456700d7) | |
 | Vester   | [0x044...d5827](https://testnet.starkscan.co/contract/0x0443b786162376268fd9e89260d8e67e8098f851c343dd3802fe47df315d5827) | |
-| Offseter | [[0x20b...6a255](https://testnet.starkscan.co/contract/0x20bae75a6448bcc76c9ccae4db8499f038baea260a034f154b03efeefa6a255) | |
+| Offseter | [0x20b...6a255](https://testnet.starkscan.co/contract/0x20bae75a6448bcc76c9ccae4db8499f038baea260a034f154b03efeefa6a255) | |
 | Yielder  | [0x042...f714b](https://testnet.starkscan.co/contract/0x042a32c967c56491e1c68656fd14f22d665c36df056269df8125cb73f33f714b) | |
 
 ## 4. Island-StarkTest
 
+| Type     | ERC-721 | ERC-3525 |
+|----------|--------------------------------------|----------|
+| Project  | [0x3d0...d8f2a](https://testnet.starkscan.co/contract/0x3d062b797ca97c2302bfdd0e9b687548771eda981d417faace4f6913ed8f2a)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet-testnet/0x3d062b797ca97c2302bfdd0e9b687548771eda981d417faace4f6913ed8f2a)<br>→ [Aspect](https://testnet.aspect.co/collection/0x3d062b797ca97c2302bfdd0e9b687548771eda981d417faace4f6913ed8f2a) | |
+| Minter   | [~0x961...b9c72~](https://testnet.starkscan.co/contract/0x961273a46088a1ced82fbe025baf1c4a4be09fe9161e91fca995930bcb9c72)<br>[0x61f...d7395](https://testnet.starkscan.co/contract/0x61f03ffbb31dea00540eb6458e7509e7be7fd6a6bcd1b3101e95dd1591d7395) | |
+| Vester   | [0x041...d587b](https://testnet.starkscan.co/contract/0x041010a46055daa1db1398644c5e598e0742a8ceb7b5d7aac8c90a18b9ed587b) | |
+| Offseter | [0x6b2...07769](https://testnet.starkscan.co/contract/0x6b22c1e524f60c7f68b074ee30fff73dbb89089c5dad1d03e8096c129107769) | |
+| Yielder  | [0x05b...2fa66](https://testnet.starkscan.co/contract/0x05b55266b1deb4102349a211ca2f339b63da6b4bd841eadb9716b656a832fa66) | |
+
 ## 5. Swamp-StarkTest
+
+| Type     | ERC-721 | ERC-3525 |
+|----------|--------------------------------------|----------|
+| Project  | [0x21f...83382](https://testnet.starkscan.co/contract/0x21f433090908c2e7a6672cdbc327f49ac11bcc922611620c2c4e0d915a83382)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet-testnet/0x21f433090908c2e7a6672cdbc327f49ac11bcc922611620c2c4e0d915a83382)<br>→ [Aspect](https://testnet.aspect.co/collection/0x21f433090908c2e7a6672cdbc327f49ac11bcc922611620c2c4e0d915a83382) | |
+| Minter   | [~0x46f...79cc0~](https://testnet.starkscan.co/contract/0x46f26273cfb2e515f780933236137467168e9c6fe6955f71173d601c8879cc0)<br>[0x5f4...9df8d](https://testnet.starkscan.co/contract/0x5f48354031f709ab82aaa19df6b23a3efcf0fcfd660778dce465bdd04f9df8d) | |
+| Vester   | [0x07a...d9e1e](https://testnet.starkscan.co/contract/0x07adc9361a726972ab4d24dd320a0a1506dcaf36a9a88423e8fc1c0a77dd9e1e) | |
+| Offseter | [0x58f...abc9b](https://testnet.starkscan.co/contract/0x58f377602a1fa56c6baf8d642c29e0cbd708d1dcd1955fcb34071f4e6cabc9b) | |
+| Yielder  | [0x06c...7ae2e](https://testnet.starkscan.co/contract/0x06cc596938bea54aa874b3e81a7f40ad6a9c7626b09956814f2d66c33cd7ae2e) | |
 
 ## 6. Croco-StarkTest
 
+| Type     | ERC-721 | ERC-3525 |
+|----------|--------------------------------------|----------|
+| Project  | [0x28c...b7f15](https://testnet.starkscan.co/contract/0x28c87a966e2f1166ba7fa8ae1cd89b47e13abcc676e5f7c508145751bbb7f15)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet-testnet/0x28c87a966e2f1166ba7fa8ae1cd89b47e13abcc676e5f7c508145751bbb7f15)<br>→ [Aspect](https://testnet.aspect.co/collection/0x28c87a966e2f1166ba7fa8ae1cd89b47e13abcc676e5f7c508145751bbb7f15) | |
+| Minter   | [~0x33d...d1f59~](https://testnet.starkscan.co/contract/0x33d8f2fe121469866acd14a95c5de1be1eaa25128398774b838c31c628d1f59)<br>[0x206...83219](https://testnet.starkscan.co/contract/0x206fa881265551ba11060778726c7c47154f37d65a3eda7855dc17091183219) | |
+| Vester   | [0x03e...ff89a](https://testnet.starkscan.co/contract/0x03e9cb6a7da34dc61c012f5d13f011e6805e75a732d57d35617a0109304ff89a) | |
+| Offseter | [0x04d...33be0d](https://testnet.starkscan.co/contract/0x04de97843030154c4ee6957b311faa1db4796e27469317330b5e4f5ed733be0d) | |
+| Yielder  | [0x03...411b8](https://testnet.starkscan.co/contract/0x038c11f3aef98b731067b1738b6c79f6533a42b21f4fd65581ac80b158d411b8) | |
+
 ## 7. Jaguar-StarkTest
+
+| Type     | ERC-721 | ERC-3525 |
+|----------|--------------------------------------|----------|
+| Project  | [0x5c3...00acf](https://testnet.starkscan.co/contract/0x5c30f6043246a0c4e45a0316806e053e63746fba3584e1f4fc1d4e7f5300acf)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet-testnet/0x5c30f6043246a0c4e45a0316806e053e63746fba3584e1f4fc1d4e7f5300acf)<br>→ [Aspect](https://testnet.aspect.co/collection/0x5c30f6043246a0c4e45a0316806e053e63746fba3584e1f4fc1d4e7f5300acf) | |
+| Minter   | [~0x6be...0d9ba~](https://testnet.starkscan.co/contract/0x6beebdd53dbfbcd3d0b467e766f6d306f4944cb3acedb724ecfad6b0bd0d9ba)<br>[0x55f...06bb4](https://testnet.starkscan.co/contract/0x55fdd31b6fd8115e68797ce907c5cd3d655a5a0211c53f6a4d21016cb506bb4) | |
+| Vester   | [0x01a...58ca2](https://testnet.starkscan.co/contract/0x01a4b92e89a09c5c2b58e0beee367dd82dba1fcc2ef3863d3063791c8a558ca2) | |
+| Offseter | [0x03c...bae64](https://testnet.starkscan.co/contract/0x03c403e9e3d671045ee23f85d7a9ce7302bf1e515b203fbb869eaf53093bae64) | |
+| Yielder  | [0x009...289f5](https://testnet.starkscan.co/contract/0x0099130f4d7a0c3c1de99cfd928e554e04ea292eb5d5f43dab156282889289f5) | |
