@@ -19,7 +19,7 @@ Protocols deloyed on alpha-goerli-1
 | Project  | [0x5a8...90e63](https://testnet.starkscan.co/contract/0x5a85cf2c715955a5d8971e01d1d98e04c31d919b6d59824efb32cc72ae90e63)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet-testnet/0x5a85cf2c715955a5d8971e01d1d98e04c31d919b6d59824efb32cc72ae90e63)<br>→ [Aspect](https://testnet.aspect.co/collection/0x5a85cf2c715955a5d8971e01d1d98e04c31d919b6d59824efb32cc72ae90e63) | |
 | Minter   | [~0x160...a0cb0~](https://testnet.starkscan.co/contract/0x1607f07db4c365c374c157d1c894c2b53dd1b59ca5509f9f5821bdd1bfa0cb0)<br>[0x5b5...55a4b](https://testnet.starkscan.co/contract/0x5b5a2148dc173e8c09bab0ab3e8e8d57ad0060621d01a912a8e33f123655a4b) | |
 | Vester   | [0x02c...bc13e9](https://testnet.starkscan.co/contract/0x02c3ec5b82dbfaa0506ad458704098264952bab2983b6eebe5dc40ecaabc13e9) | |
-| Offseter | [0x4d9...eb26d](https://testnet.starkscan.co/contract/0x4d9fb5c146cc4013da2db5f6bba1a5251f39d34e6364903c4270a6dab5eb26d) | |
+| Offseter | [0x7f9...12286](https://testnet.starkscan.co/contract/0x7f99ec4a2205dace3aa5752ce573552771a7496e75f33278c36e539eb112286) | |
 | Yielder  | [0x058...41e4c](https://testnet.starkscan.co/contract/0x0587a159e5722015608097f0e4f3a94af16a6ed8a8c426e28283aa1db2341e4c) | |
 
 ## 3. Sunset-StarkTest
