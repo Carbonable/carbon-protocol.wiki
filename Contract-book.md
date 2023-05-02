@@ -1,3 +1,57 @@
+# Protocol Mainnet
+
+Protocols deloyed on alpha-mainnet
+
+## 1. Banegas Farm
+
+| Type     | ERC-721 | ERC-3525 |
+|----------|--------------------------------------|----------|
+| Project  | [0x404...025c6](https://starkscan.co/contract/0x4047810e4f759336f941a16b6de9d8d2f934e976b9a9431a2964646df9025c6)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet/0x4047810e4f759336f941a16b6de9d8d2f934e976b9a9431a2964646df9025c6)<br>→ [Aspect](https://aspect.co/collection/0x4047810e4f759336f941a16b6de9d8d2f934e976b9a9431a2964646df9025c6) | |
+| Minter   | [0x751...76da4](https://starkscan.co/contract/0x751d90d78f315ca518d8bdbb2a87c822279b89200f43d9a367d849632176da4) | |
+| Vester   |  |  |
+| Offseter |  |  |
+| Yielder  |  |  |
+
+## 2. Las Delicias
+
+| Type     | ERC-721 | ERC-3525 |
+|----------|--------------------------------------|----------|
+| Project  | [0xebf...6061e](https://starkscan.co/contract/0xebf4bbab9c934fa0212c9358331d4a9543ad66a7e0007d4a720cfa6b56061e)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet/0xebf4bbab9c934fa0212c9358331d4a9543ad66a7e0007d4a720cfa6b56061e)<br>→ [Aspect](https://aspect.co/collection/0xebf4bbab9c934fa0212c9358331d4a9543ad66a7e0007d4a720cfa6b56061e) | |
+| Minter   | [0x2f3...f1dff](https://starkscan.co/contract/0x2f3395e63079818591f240b2fa5fdaef5af7ed81b6783e1ab047259c72f1dff) | |
+| Vester   |  |  |
+| Offseter |  |  |
+| Yielder  |  |  |
+
+## 3. Manjarisoa (S)
+
+| Type     | ERC-721 | ERC-3525 |
+|----------|--------------------------------------|----------|
+| Project  | [0x054...d4f09](https://starkscan.co/contract/0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet/0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09)<br>→ [Aspect](https://aspect.co/collection/0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09) | |
+| Minter   | [0x532...9c646](https://starkscan.co/contract/0x5321d00440218677b1de426679b7e77381dbb846ee1ae54dc084951f99c646) | |
+| Vester   |  |  |
+| Offseter |  |  |
+| Yielder  |  |  |
+
+## 4. Manjarisoa (M)
+
+| Type     | ERC-721 | ERC-3525 |
+|----------|--------------------------------------|----------|
+| Project  | [0x619...dce21](https://starkscan.co/contract/0x6191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet/0x6191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21)<br>→ [Aspect](https://aspect.co/collection/0x6191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21) | |
+| Minter   | [0x3d9...8ccd8](https://starkscan.co/contract/0x3d983ed77d966515c066d49aa35cefffc89231cb33b9593a8964f58eca8ccd8) | |
+| Vester   |  |  |
+| Offseter |  |  |
+| Yielder  |  |  |
+
+## 5. Manjarisoa (L)
+
+| Type     | ERC-721 | ERC-3525 |
+|----------|--------------------------------------|----------|
+| Project  | [0x61b...06e8e](https://starkscan.co/contract/0x61bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e)<br>→ [Mintsquare](https://mintsquare.io/collection/starknet/0x61bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e)<br>→ [Aspect](https://aspect.co/collection/0x61bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e) | |
+| Minter   | [0x645...ddfb1](https://starkscan.co/contract/0x6458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1) | |
+| Vester   |  |  |
+| Offseter |  |  |
+| Yielder  |  |  |
+
 # Protocol Testnet-1
 
 Protocols deloyed on alpha-goerli-1
