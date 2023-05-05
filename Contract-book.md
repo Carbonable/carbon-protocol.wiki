@@ -75,7 +75,7 @@ Protocols deloyed on alpha-goerli-1
 | Minter   | [~0x160...a0cb0~](https://testnet.starkscan.co/contract/0x1607f07db4c365c374c157d1c894c2b53dd1b59ca5509f9f5821bdd1bfa0cb0)<br>[0x5b5...55a4b](https://testnet.starkscan.co/contract/0x5b5a2148dc173e8c09bab0ab3e8e8d57ad0060621d01a912a8e33f123655a4b) | [0x217...caee8](https://testnet.starkscan.co/contract/0x2174dd4cfa4363ab5a18e5f2bd39da1e8bc8c6135108d52dac53b5eecacaee8) |
 | Vester   | [0x02c...bc13e9](https://testnet.starkscan.co/contract/0x02c3ec5b82dbfaa0506ad458704098264952bab2983b6eebe5dc40ecaabc13e9) | [0x567...ecadf](https://testnet.starkscan.co/contract/0x56712195b5253930593ed0ead52d8bfeaf6704a357687255a25786ca2cecadf) |
 | Offseter | [0x7f9...12286](https://testnet.starkscan.co/contract/0x7f99ec4a2205dace3aa5752ce573552771a7496e75f33278c36e539eb112286) | [0x7fb...e29c5](https://testnet.starkscan.co/contract/0x7fb6ba4ab89cf60c71d6c1a11dca01faae0866536a64c73a1e33362012e29c5) |
-| Yielder  | [0x058...41e4c](https://testnet.starkscan.co/contract/0x0587a159e5722015608097f0e4f3a94af16a6ed8a8c426e28283aa1db2341e4c) | [0x7b2...666a2](https://testnet.starkscan.co/contract/0x7b29d12779007489d99a4f8f458eacfb7b889b07845ec9058bf38bedf666a2) |
+| Yielder  | [0x058...41e4c](https://testnet.starkscan.co/contract/0x0587a159e5722015608097f0e4f3a94af16a6ed8a8c426e28283aa1db2341e4c) | [~0x7b2...666a2~](https://testnet.starkscan.co/contract/0x7b29d12779007489d99a4f8f458eacfb7b889b07845ec9058bf38bedf666a2)<br>[0x016...7cca8](https://testnet.starkscan.co/contract/0x01634da79ff74228c1e8dadb436101456c3cb7f28beffc04bdc6b0524057cca8) |
 
 ## 3. Sunset-StarkTest
 
