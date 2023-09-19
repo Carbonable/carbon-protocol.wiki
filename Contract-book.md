@@ -280,30 +280,30 @@ Protocols deloyed on alpha-goerli-1
 
 | Type     | ERC-721                                                | ERC-3525                                                                             | ERC-3525 (v2)                    |
 |----------|--------------------------------------------------------|--------------------------------------------------------------------------------------|----------------------------------|
-| Project  | [0x5c3...00acf][tP7_0_0]                               | [0x722...b7da64][tP7_1_0] (slot 7)                                                   | [0x050...d2ad][tP7_2_0] (slot 1) |
-| Minter   | [~0x6be...0d9ba~][tM7_0_0]<br>[0x55f...06bb4][tM7_0_1] | [0x6f6...b7946][tM7_1_0]                                                             | [0x064...99f5][tM7_2_0]          |
-| Offseter |                                                        | [~0x27a...d8418~][tO7_1_0]<br>[0x71c...004b2][tO7_1_1]                               | [0x06e...a2d2][tO7_2_0]          |
-| Yielder  |                                                        | [~0x261...8d446~][tY7_1_0]<br>[~0x7ef...c0fd7~][tY7_1_1]<br>[0x50f...a8be0][tY7_1_2] | [0x045...a0ec][tY7_2_0]          |
+| Project  | [0x5c3...00acf][tP7_0_0]                               | [0x722...b7da64][tP7_1_0] (slot 7)                                                   | [0x007...27b3e][tP7_2_0] (slot 1) |
+| Minter   | [~0x6be...0d9ba~][tM7_0_0]<br>[0x55f...06bb4][tM7_0_1] | [0x6f6...b7946][tM7_1_0]                                                             | [0x04a...12deb][tM7_2_0]          |
+| Offseter |                                                        | [~0x27a...d8418~][tO7_1_0]<br>[0x71c...004b2][tO7_1_1]                               | [0x058...9354a][tO7_2_0]          |
+| Yielder  |                                                        | [~0x261...8d446~][tY7_1_0]<br>[~0x7ef...c0fd7~][tY7_1_1]<br>[0x50f...a8be0][tY7_1_2] | [0x05a...5ec3e][tY7_2_0]          |
 
 <!-- DATA -->
 
 [tP7_0_0]: https://testnet.starkscan.co/contract/0x5c30f6043246a0c4e45a0316806e053e63746fba3584e1f4fc1d4e7f5300acf
 [tP7_1_0]: https://testnet.starkscan.co/contract/0x722559df8b45ed4b82aceeaa08f46111ba6d03419916703c7b6990a8ab7da64
-[tP7_2_0]: https://testnet.starkscan.co/contract/0x050da7d4a7815efafaa8b731b30b8b0abdad519a7626f52c602f5ec4b3c4d2ad
+[tP7_2_0]: https://testnet.starkscan.co/contract/0x007afb15db3fb57839fec89c20754eb59f8d7e3f87d953ee68b0a99b6f527b3e
 
 [tM7_0_0]: https://testnet.starkscan.co/contract/0x6beebdd53dbfbcd3d0b467e766f6d306f4944cb3acedb724ecfad6b0bd0d9ba
 [tM7_0_1]: https://testnet.starkscan.co/contract/0x55fdd31b6fd8115e68797ce907c5cd3d655a5a0211c53f6a4d21016cb506bb4
 [tM7_1_0]: https://testnet.starkscan.co/contract/0x6f67bfd696e62bbfb379372ed9588ea9c27b708eb959164ecc1590f6f0b7946
-[tM7_2_0]: https://testnet.starkscan.co/contract/0x06497a0757f40cc35478c11da6f549b4d4b62b03939b19b2acbbc17b4da499f5
+[tM7_2_0]: https://testnet.starkscan.co/contract/0x04a125aa0344c7570b2fc98f833355360ce3fca0ed8ba476d2555931f0012deb
 
 [tO7_1_0]: https://testnet.starkscan.co/contract/0x27a6b8793239fc3c1f1b875a5db63a472ce1565966899a5c3f567c88dad8418
 [tO7_1_1]: https://testnet.starkscan.co/contract/0x0071c628bc77366f23f2c1a3d08705c5892c714df9225c99e47d08e8101004b2
-[tO7_2_0]: https://testnet.starkscan.co/contract/0x06e39678b93f759236d02f3d7c0d774988fffb72c10c8942b7b17a38beb2a2d2
+[tO7_2_0]: https://testnet.starkscan.co/contract/0x058129fcc5041ff78210d8e74e6410a3031a0f7c74b748c411ec5383c819354a
 
 [tY7_1_0]: https://testnet.starkscan.co/contract/0x2617e5bfca5c04cae19bed6ca3358c148269c5a9cb3e3b82d3e45b50a28d446
 [tY7_1_1]: https://testnet.starkscan.co/contract/0x7efdf6c714b9a3979497d213aa9ad9d79c8e4350a1ad25299fad4a389ec0fd7
 [tY7_1_2]: https://testnet.starkscan.co/contract/0x050f51669eb68a2799a4b62164c02d71932104940612108a4271b5fe357a8be0
-[tY7_2_0]: https://testnet.starkscan.co/contract/0x04584f2d175ccff0e4d4cfdcb2d001247923a1524b968dd6447753233597a0ec
+[tY7_2_0]: https://testnet.starkscan.co/contract/0x05a5bf8b7269b580dfdec38f84bcf834032aa44d469f5a484cedd49def95ec3e
 
 ### Absorptions and prices
 
