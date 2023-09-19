@@ -278,12 +278,13 @@ Protocols deloyed on alpha-goerli-1
 
 ## 7. Jaguar-StarkTest
 
-| Type     | ERC-721                                                | ERC-3525                                                                             | ERC-3525 (v2)                    |
-|----------|--------------------------------------------------------|--------------------------------------------------------------------------------------|----------------------------------|
+| Type     | ERC-721                                                | ERC-3525                                                                             | ERC-3525 (v2)                     |
+|----------|--------------------------------------------------------|--------------------------------------------------------------------------------------|-----------------------------------|
 | Project  | [0x5c3...00acf][tP7_0_0]                               | [0x722...b7da64][tP7_1_0] (slot 7)                                                   | [0x007...27b3e][tP7_2_0] (slot 1) |
 | Minter   | [~0x6be...0d9ba~][tM7_0_0]<br>[0x55f...06bb4][tM7_0_1] | [0x6f6...b7946][tM7_1_0]                                                             | [0x04a...12deb][tM7_2_0]          |
 | Offseter |                                                        | [~0x27a...d8418~][tO7_1_0]<br>[0x71c...004b2][tO7_1_1]                               | [0x058...9354a][tO7_2_0]          |
 | Yielder  |                                                        | [~0x261...8d446~][tY7_1_0]<br>[~0x7ef...c0fd7~][tY7_1_1]<br>[0x50f...a8be0][tY7_1_2] | [0x05a...5ec3e][tY7_2_0]          |
+| Migrator |                                                        |                                                                                      | [0x038...09542][tU7_2_0]          |
 
 <!-- DATA -->
 
@@ -304,6 +305,8 @@ Protocols deloyed on alpha-goerli-1
 [tY7_1_1]: https://testnet.starkscan.co/contract/0x7efdf6c714b9a3979497d213aa9ad9d79c8e4350a1ad25299fad4a389ec0fd7
 [tY7_1_2]: https://testnet.starkscan.co/contract/0x050f51669eb68a2799a4b62164c02d71932104940612108a4271b5fe357a8be0
 [tY7_2_0]: https://testnet.starkscan.co/contract/0x05a5bf8b7269b580dfdec38f84bcf834032aa44d469f5a484cedd49def95ec3e
+
+[tU7_2_0]: https://testnet.starkscan.co/contract/0x038bda5692f09a6eb52cb3eec0b23d56755134842989601f935f521505509542
 
 ### Absorptions and prices
 
