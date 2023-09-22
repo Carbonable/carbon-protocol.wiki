@@ -282,7 +282,7 @@ Protocols deloyed on alpha-goerli-1
 |----------|--------------------------------------------------------|--------------------------------------------------------------------------------------|-----------------------------------|
 | Project  | [0x5c3...00acf][tP7_0_0]                               | [0x722...b7da64][tP7_1_0] (slot 7)                                                   | [0x007...27b3e][tP7_2_0] (slot 1) |
 | Minter   | [~0x6be...0d9ba~][tM7_0_0]<br>[0x55f...06bb4][tM7_0_1] | [0x6f6...b7946][tM7_1_0]                                                             | [0x04a...12deb][tM7_2_0]          |
-| Offseter |                                                        | [~0x27a...d8418~][tO7_1_0]<br>[0x71c...004b2][tO7_1_1]                               | [0x058...9354a][tO7_2_0]          |
+| Offseter |                                                        | [~0x27a...d8418~][tO7_1_0]<br>[0x71c...004b2][tO7_1_1]                               | [0x02f...afd7d][tO7_2_0]          |
 | Yielder  |                                                        | [~0x261...8d446~][tY7_1_0]<br>[~0x7ef...c0fd7~][tY7_1_1]<br>[0x50f...a8be0][tY7_1_2] | [0x05a...5ec3e][tY7_2_0]          |
 | Migrator |                                                        |                                                                                      | [0x038...09542][tU7_2_0]          |
 
@@ -299,7 +299,7 @@ Protocols deloyed on alpha-goerli-1
 
 [tO7_1_0]: https://testnet.starkscan.co/contract/0x27a6b8793239fc3c1f1b875a5db63a472ce1565966899a5c3f567c88dad8418
 [tO7_1_1]: https://testnet.starkscan.co/contract/0x0071c628bc77366f23f2c1a3d08705c5892c714df9225c99e47d08e8101004b2
-[tO7_2_0]: https://testnet.starkscan.co/contract/0x058129fcc5041ff78210d8e74e6410a3031a0f7c74b748c411ec5383c819354a
+[tO7_2_0]: https://testnet.starkscan.co/contract/0x02ffdf75ff11dd22b5e5a964b2db93d0505361b8b6c9fa9cf765bb78ef3afd7d
 
 [tY7_1_0]: https://testnet.starkscan.co/contract/0x2617e5bfca5c04cae19bed6ca3358c148269c5a9cb3e3b82d3e45b50a28d446
 [tY7_1_1]: https://testnet.starkscan.co/contract/0x7efdf6c714b9a3979497d213aa9ad9d79c8e4350a1ad25299fad4a389ec0fd7
