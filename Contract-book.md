@@ -92,6 +92,15 @@ Protocols deloyed on alpha-goerli-1
 [omT1_0_0]: https://testnet.starkscan.co/contract/0x06d8c552e28dddcc4db6e5b583b1e3eb49ad4bb1590627eb647a171fa5932f50
 [ymT1_0_0]: https://testnet.starkscan.co/contract/0x01501d9da8b09b8bb6074c398f138615e0a09b7ada4bcc740b2e7af04c60efbd
 
+- Absorption
+> - Absorption Timestamp :  1695895200 (28 septembre 12h), 1696500000 (5 octobre 12h), 1697104800((12 octobre 12h), 1697709600 (le 19 octobre 12h)
+> - Absorption Value (carbon unit) : 0,157300000,1415700000,1573000000
+
+- Yield 
+> - Pricing Time : 1695895200 (28 septembre 12h), 1695988800 (29 septembre 14h), 1696248000 (2 octobre 14h), 1697198400 (13 octobre 14h), 1697709600 (19 octobre 14h)
+> - Pricing (in $ per ton) : 20,18,25,23,40
+
+
 ## 1. Orang-StarkTest
 
 | Type     | ERC-721                                                | ERC-3525                                                                             |
