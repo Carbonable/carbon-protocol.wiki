@@ -76,6 +76,21 @@ Protocols deloyed on alpha-mainnet
 
 Protocols deloyed on alpha-goerli-1
 
+## 1. Banegas Farm
+
+| Type     | ERC-721                  | ERC-3525 |
+|----------|--------------------------|----------|
+| Project  | [0x04c...7311][pmT1_0_0] |          |
+| Minter   |  |          |
+| Offseter |                          |          |
+| Yielder  |                          |          |
+
+<!-- DATA -->
+
+[pmT1_0_0]: https://testnet.starkscan.co/contract/0x04c04ce426ece3591c7616ea7d5cb6acdf18bd28468610d32f0ca69f06d07311
+[pmT1_0_0]: 
+
+
 ## 1. Orang-StarkTest
 
 | Type     | ERC-721                                                | ERC-3525                                                                             |
