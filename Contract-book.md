@@ -78,12 +78,12 @@ Protocols deloyed on alpha-goerli-1
 
 ## 1. Banegas Farm
 
-| Type     | ERC-721    |       ERC-3525 (v2)        |
-|----------|------------|----------------------------|
-| Project  |            | [0x04c...7311][pmT1_0_0]   |
-| Minter   |            | [0x052...24ea][mmT1_0_0]   |
-| Offseter |            | [0x06d...2f50][omT1_0_0]   |
-| Yielder  |            | [0x015...efbd][ymT1_0_0]   |
+| Type     | ERC-721    |       ERC-3525 (v2)                |
+|----------|------------|------------------------------------|
+| Project  |            | [0x04c...7311][pmT1_0_0] (slot 1)  |
+| Minter   |            | [0x052...24ea][mmT1_0_0]           |
+| Offseter |            | [0x06d...2f50][omT1_0_0]           |
+| Yielder  |            | [0x015...efbd][ymT1_0_0]           |
 
 <!-- DATA -->
 
