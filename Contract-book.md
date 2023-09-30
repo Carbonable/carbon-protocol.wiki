@@ -113,27 +113,32 @@ Protocols deloyed on alpha-goerli-1
 | Type     | ERC-721    |       ERC-3525 (v2)                |
 |----------|------------|------------------------------------|
 | Project  |            | [0x04c...7311][pmT1_0_0] (slot 2)  |
-| Minter   |            | [0x037...f540][mmT1_0_0]           |
-| Offseter |            | [0x06d...2f50][omT1_0_0]           |
-| Yielder  |            | [0x015...efbd][ymT1_0_0]           |
+| Minter   |            | [0x07b4...3507][mmT1_0_0]          |
+| Offseter |            | [0x039...1443][omT1_0_0]           |
+| Yielder  |            | [0x007...cdc][ymT1_0_0]            |
 
 <!-- DATA -->
 
 [pmT1_0_0]: https://testnet.starkscan.co/contract/0x04c04ce426ece3591c7616ea7d5cb6acdf18bd28468610d32f0ca69f06d07311
-[mmT1_0_0]: https://testnet.starkscan.co/contract/
-[omT1_0_0]: https://testnet.starkscan.co/contract/
-[ymT1_0_0]: https://testnet.starkscan.co/contract/
+[mmT1_0_0]: https://testnet.starkscan.co/contract/0x07b4f6630d9e9f82db297de7182e0940187dd813ac9630e84684d8c093923507
+[omT1_0_0]: https://testnet.starkscan.co/contract/0x039af9b66dd79a0dfe4f34bd75cffcd913a93073c4e606bd4ccfd90173f91443
+[ymT1_0_0]: https://testnet.starkscan.co/contract/0x007b7a5318c878bdbbc479b957ac4ab5036c867dc126b9626ea7d2c9efa0ccdc
 
 ### Absorption & Pricing curve
 | Times             | Timestamp Unix | Absorption      |
 | ----------------- | -------------- | --------------- |
 | 28 septembre 12h  | 1695895200     | 0               |
-| 5 octobre 12h     | 1696500000     |        |
-| 12 octobre 12h    | 1697104800     |       |
-| 19 octobre 12h    | 1697709600     |       |
+| 5 octobre 12h     | 1696500000     | 9900000000      |
+| 12 octobre 12h    | 1697104800     | 29700000000     |
+| 19 octobre 12h    | 1697709600     | 39600000000     |
 
-| Times            | Timestamp Unix | Pricing |
-|------------------|----------------|---------|
+| Times             | Timestamp Unix | Price |
+| ----------------- | -------------- | ----- |
+| 28 Sep 2023 12:00  | 1695895200     | 22    |
+| 29 Sep 2023 14:00  | 1695988800     | 26    |
+| 2 Oct 2023 14:00   | 1696248000     | 18    |
+| 13 Oct 2023 14:00  | 1697198400     | 12    |
+| 19 Oct 2023 14:00  | 1697709600     | 45    |
 
 
 
