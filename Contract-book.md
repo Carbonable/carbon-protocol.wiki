@@ -81,14 +81,14 @@ Protocols deloyed on alpha-goerli-1
 | Type     | ERC-721    |       ERC-3525 (v2)                |
 |----------|------------|------------------------------------|
 | Project  |            | [0x04c...7311][pmT1_0_0] (slot 1)  |
-| Minter   |            | [0x052...24ea][mmT1_0_0]           |
+| Minter   |            | [0x037...f540][mmT1_0_0]           |
 | Offseter |            | [0x06d...2f50][omT1_0_0]           |
 | Yielder  |            | [0x015...efbd][ymT1_0_0]           |
 
 <!-- DATA -->
 
 [pmT1_0_0]: https://testnet.starkscan.co/contract/0x04c04ce426ece3591c7616ea7d5cb6acdf18bd28468610d32f0ca69f06d07311
-[mmT1_0_0]: https://testnet.starkscan.co/contract/0x0521e3791f0f9d375f8099bf9bd05c7082785118b910a2c33345f24bf5f724ea
+[mmT1_0_0]: https://testnet.starkscan.co/contract/0x037b9ad6a81823b0c0439b15f4836de1739fb82b224650527bc24175fea1f540
 [omT1_0_0]: https://testnet.starkscan.co/contract/0x06d8c552e28dddcc4db6e5b583b1e3eb49ad4bb1590627eb647a171fa5932f50
 [ymT1_0_0]: https://testnet.starkscan.co/contract/0x01501d9da8b09b8bb6074c398f138615e0a09b7ada4bcc740b2e7af04c60efbd
 
