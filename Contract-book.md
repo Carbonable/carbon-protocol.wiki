@@ -92,6 +92,7 @@ Protocols deloyed on alpha-goerli-1
 [omT1_0_0]: https://testnet.starkscan.co/contract/0x06d8c552e28dddcc4db6e5b583b1e3eb49ad4bb1590627eb647a171fa5932f50
 [ymT1_0_0]: https://testnet.starkscan.co/contract/0x01501d9da8b09b8bb6074c398f138615e0a09b7ada4bcc740b2e7af04c60efbd
 
+### Absorption & Pricing curve
 | Times             | Timestamp Unix | Absorption      |
 | ----------------- | -------------- | --------------- |
 | 28 septembre 12h  | 1695895200     | 0               |
