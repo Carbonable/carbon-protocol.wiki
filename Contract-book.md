@@ -108,6 +108,34 @@ Protocols deloyed on alpha-goerli-1
 | 13 octobre 14h   | 1697198400     | 23      |
 | 19 octobre 14h   | 1697709600     | 40      |
 
+## 1. Banegas Farm
+
+| Type     | ERC-721    |       ERC-3525 (v2)                |
+|----------|------------|------------------------------------|
+| Project  |            | [0x04c...7311][pmT1_0_0] (slot 2)  |
+| Minter   |            | [0x037...f540][mmT1_0_0]           |
+| Offseter |            | [0x06d...2f50][omT1_0_0]           |
+| Yielder  |            | [0x015...efbd][ymT1_0_0]           |
+
+<!-- DATA -->
+
+[pmT1_0_0]: https://testnet.starkscan.co/contract/0x04c04ce426ece3591c7616ea7d5cb6acdf18bd28468610d32f0ca69f06d07311
+[mmT1_0_0]: https://testnet.starkscan.co/contract/
+[omT1_0_0]: https://testnet.starkscan.co/contract/
+[ymT1_0_0]: https://testnet.starkscan.co/contract/
+
+### Absorption & Pricing curve
+| Times             | Timestamp Unix | Absorption      |
+| ----------------- | -------------- | --------------- |
+| 28 septembre 12h  | 1695895200     | 0               |
+| 5 octobre 12h     | 1696500000     |        |
+| 12 octobre 12h    | 1697104800     |       |
+| 19 octobre 12h    | 1697709600     |       |
+
+| Times            | Timestamp Unix | Pricing |
+|------------------|----------------|---------|
+
+
 
 ## 1. Orang-StarkTest
 
