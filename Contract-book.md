@@ -108,7 +108,7 @@ Protocols deloyed on alpha-goerli-1
 | 13 octobre 14h   | 1697198400     | 23      |
 | 19 octobre 14h   | 1697709600     | 40      |
 
-## 1. Banegas Farm
+## 1. Last Delicias
 
 | Type     | ERC-721    |       ERC-3525 (v2)                |
 |----------|------------|------------------------------------|
