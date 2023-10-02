@@ -346,31 +346,31 @@ Protocols deloyed on alpha-goerli-1
 
 | Type     | ERC-721                                                | ERC-3525                                                                             | ERC-3525 (v2)                     |
 |----------|--------------------------------------------------------|--------------------------------------------------------------------------------------|-----------------------------------|
-| Project  | [0x5c3...00acf][tP7_0_0]                               | [0x722...b7da64][tP7_1_0] (slot 7)                                                   | [0x007...27b3e][tP7_2_0] (slot 1) |
-| Minter   | [~0x6be...0d9ba~][tM7_0_0]<br>[0x55f...06bb4][tM7_0_1] | [0x6f6...b7946][tM7_1_0]                                                             | [0x04a...12deb][tM7_2_0]          |
-| Offseter |                                                        | [~0x27a...d8418~][tO7_1_0]<br>[0x71c...004b2][tO7_1_1]                               | [0x02f...afd7d][tO7_2_0]          |
+| Project  | [0x5c3...00acf][tP7_0_0]                               | [0x722...b7da64][tP7_1_0] (slot 7)                                                   | [0x04c...311][tP7_2_0] (slot 666) |
+| Minter   | [~0x6be...0d9ba~][tM7_0_0]<br>[0x55f...06bb4][tM7_0_1] | [0x6f6...b7946][tM7_1_0]                                                             | [0x00b49...70a2][tM7_2_0]          |
+| Offseter |                                                        | [~0x27a...d8418~][tO7_1_0]<br>[0x71c...004b2][tO7_1_1]                               | [0x02d3...014][tO7_2_0]          |
 | Yielder  |                                                        | [~0x261...8d446~][tY7_1_0]<br>[~0x7ef...c0fd7~][tY7_1_1]<br>[0x50f...a8be0][tY7_1_2] | [0x05a...5ec3e][tY7_2_0]          |
-| Migrator |                                                        |                                                                                      | [0x038...09542][tU7_2_0]          |
+| Migrator |                                                        |                                                                                      | [0x06c4...5e5][tU7_2_0]          |
 
 <!-- DATA -->
 
 [tP7_0_0]: https://testnet.starkscan.co/contract/0x5c30f6043246a0c4e45a0316806e053e63746fba3584e1f4fc1d4e7f5300acf
 [tP7_1_0]: https://testnet.starkscan.co/contract/0x722559df8b45ed4b82aceeaa08f46111ba6d03419916703c7b6990a8ab7da64
-[tP7_2_0]: https://testnet.starkscan.co/contract/0x007afb15db3fb57839fec89c20754eb59f8d7e3f87d953ee68b0a99b6f527b3e
+[tP7_2_0]: https://testnet.starkscan.co/contract/0x04c04ce426ece3591c7616ea7d5cb6acdf18bd28468610d32f0ca69f06d07311
 
 [tM7_0_0]: https://testnet.starkscan.co/contract/0x6beebdd53dbfbcd3d0b467e766f6d306f4944cb3acedb724ecfad6b0bd0d9ba
 [tM7_0_1]: https://testnet.starkscan.co/contract/0x55fdd31b6fd8115e68797ce907c5cd3d655a5a0211c53f6a4d21016cb506bb4
 [tM7_1_0]: https://testnet.starkscan.co/contract/0x6f67bfd696e62bbfb379372ed9588ea9c27b708eb959164ecc1590f6f0b7946
-[tM7_2_0]: https://testnet.starkscan.co/contract/0x04a125aa0344c7570b2fc98f833355360ce3fca0ed8ba476d2555931f0012deb
+[tM7_2_0]: https://testnet.starkscan.co/contract/0x00b49c41bf0553a3eb39a8732b17d543761bfb65d562f42c28ea77a4d64d70a2
 
 [tO7_1_0]: https://testnet.starkscan.co/contract/0x27a6b8793239fc3c1f1b875a5db63a472ce1565966899a5c3f567c88dad8418
 [tO7_1_1]: https://testnet.starkscan.co/contract/0x0071c628bc77366f23f2c1a3d08705c5892c714df9225c99e47d08e8101004b2
-[tO7_2_0]: https://testnet.starkscan.co/contract/0x02ffdf75ff11dd22b5e5a964b2db93d0505361b8b6c9fa9cf765bb78ef3afd7d
+[tO7_2_0]: https://testnet.starkscan.co/contract/0x02d3c8bbfd15718752e57299402abafc54d6b9c05522eee9b8d5aedf8a396014
 
 [tY7_1_0]: https://testnet.starkscan.co/contract/0x2617e5bfca5c04cae19bed6ca3358c148269c5a9cb3e3b82d3e45b50a28d446
 [tY7_1_1]: https://testnet.starkscan.co/contract/0x7efdf6c714b9a3979497d213aa9ad9d79c8e4350a1ad25299fad4a389ec0fd7
 [tY7_1_2]: https://testnet.starkscan.co/contract/0x050f51669eb68a2799a4b62164c02d71932104940612108a4271b5fe357a8be0
-[tY7_2_0]: https://testnet.starkscan.co/contract/0x05a5bf8b7269b580dfdec38f84bcf834032aa44d469f5a484cedd49def95ec3e
+[tY7_2_0]: https://testnet.starkscan.co/contract/0x06c4c15d51bf13bffb3f6a9ffd627ed343df37d5a4ec3858ee5a05c5a81f75e5
 
 [tU7_2_0]: https://testnet.starkscan.co/contract/0x038bda5692f09a6eb52cb3eec0b23d56755134842989601f935f521505509542
 
