@@ -72,9 +72,9 @@ Protocols deloyed on alpha-mainnet
 [mP5_0_0]: https://starkscan.co/contract/0x61bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e
 [mM5_0_0]: https://starkscan.co/contract/0x6458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1
 
-# Protocol Testnet-1
+# Protocol Testnet
 
-Protocols deloyed on alpha-goerli-1
+Protocols deloyed on alpha-goerli
 
 ## 1. Banegas Farm
 
@@ -93,14 +93,14 @@ Protocols deloyed on alpha-goerli-1
 [ymT1_0_0]: https://testnet.starkscan.co/contract/0x01501d9da8b09b8bb6074c398f138615e0a09b7ada4bcc740b2e7af04c60efbd
 
 ### Absorption & Pricing curve
-| Times             | Timestamp Unix | Absorption      |
+| Times             | Unix Timestamp | Absorption      |
 | ----------------- | -------------- | --------------- |
 | 28 septembre 12h  | 1695895200     | 0               |
 | 5 octobre 12h     | 1696500000     | 157300000       |
 | 12 octobre 12h    | 1697104800     | 1415700000      |
 | 19 octobre 12h    | 1697709600     | 1573000000      |
 
-| Times            | Timestamp Unix | Pricing |
+| Times            | Unix Timestamp | Pricing |
 |------------------|----------------|---------|
 | 28 septembre 12h | 1695895200     | 20      |
 | 29 septembre 14h | 1695988800     | 18      |
@@ -108,7 +108,7 @@ Protocols deloyed on alpha-goerli-1
 | 13 octobre 14h   | 1697198400     | 23      |
 | 19 octobre 14h   | 1697709600     | 40      |
 
-## 1. Last Delicias
+## 1. Las Delicias
 
 | Type     | ERC-721    |       ERC-3525 (v2)                |
 |----------|------------|------------------------------------|
@@ -125,15 +125,15 @@ Protocols deloyed on alpha-goerli-1
 [ymT2_0_0]: https://testnet.starkscan.co/contract/0x007b7a5318c878bdbbc479b957ac4ab5036c867dc126b9626ea7d2c9efa0ccdc
 
 ### Absorption & Pricing curve
-| Times             | Timestamp Unix | Absorption      |
+| Times             | Unix Timestamp | Absorption      |
 | ----------------- | -------------- | --------------- |
 | 28 septembre 12h  | 1695895200     | 0               |
 | 5 octobre 12h     | 1696500000     | 9900000000      |
 | 12 octobre 12h    | 1697104800     | 29700000000     |
 | 19 octobre 12h    | 1697709600     | 39600000000     |
 
-| Times             | Timestamp Unix | Price |
-| ----------------- | -------------- | ----- |
+| Times              | Unix  Timestamp| Price |
+| -----------------_ | -------------- | ----- |
 | 28 Sep 2023 12:00  | 1695895200     | 22    |
 | 29 Sep 2023 14:00  | 1695988800     | 26    |
 | 2 Oct 2023 14:00   | 1696248000     | 18    |
