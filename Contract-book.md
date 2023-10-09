@@ -80,17 +80,17 @@ Protocols deloyed on alpha-goerli
 
 | Type     | ERC-721    |       ERC-3525 (v2)                |
 |----------|------------|------------------------------------|
-| Project  |            | [0x04c...7311][pmT1_0_0] (slot 1)  |
-| Minter   |            | [0x037...f540][mmT1_0_0]           |
-| Offseter |            | [0x06d...2f50][omT1_0_0]           |
-| Yielder  |            | [0x015...efbd][ymT1_0_0]           |
+| Project  |            | [0x04b...6d0d][pmT1_0_0] (slot 1)  |
+| Minter   |            | [0x05b...7d27][mmT1_0_0]           |
+| Offseter |            | [0x032...80c2][omT1_0_0]           |
+| Yielder  |            | [0x000...3b19][ymT1_0_0]           |
 
 <!-- DATA -->
 
-[pmT1_0_0]: https://testnet.starkscan.co/contract/0x04c04ce426ece3591c7616ea7d5cb6acdf18bd28468610d32f0ca69f06d07311
-[mmT1_0_0]: https://testnet.starkscan.co/contract/0x037b9ad6a81823b0c0439b15f4836de1739fb82b224650527bc24175fea1f540
-[omT1_0_0]: https://testnet.starkscan.co/contract/0x06d8c552e28dddcc4db6e5b583b1e3eb49ad4bb1590627eb647a171fa5932f50
-[ymT1_0_0]: https://testnet.starkscan.co/contract/0x01501d9da8b09b8bb6074c398f138615e0a09b7ada4bcc740b2e7af04c60efbd
+[pmT1_0_0]: https://testnet.starkscan.co/contract/0x04b9f63c40668305ff651677f97424921bcd1b781aafa66d1b4948a87f056d0d
+[mmT1_0_0]: https://testnet.starkscan.co/contract/0x05b0284f48c47bb5ae64af1dc42cf4b60a5d24df8105d01942e5ac4926047d27
+[omT1_0_0]: https://testnet.starkscan.co/contract/0x032f39e989f21b7b2001e99e5d5f0c3a2aa166fc162dba35a2e4bf58da2a80c2
+[ymT1_0_0]: https://testnet.starkscan.co/contract/0x000ca9e8277458d3f0340985d25000987400593e116f1a99c429dd5d00363b19
 
 ### Absorption & Pricing curve
 | Times             | Unix Timestamp | Absorption      |
