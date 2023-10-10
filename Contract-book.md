@@ -81,14 +81,14 @@ Protocols deloyed on alpha-goerli
 | Type     | ERC-721    |       ERC-3525 (v2)                |
 |----------|------------|------------------------------------|
 | Project  |            | [0x04b...6d0d][pmT1_0_0] (slot 1)  |
-| Minter   |            | [0x05b...7d27][mmT1_0_0]           |
+| Minter   |            | [0x077...ebfe][mmT1_0_0]           |
 | Offseter |            | [0x032...80c2][omT1_0_0]           |
 | Yielder  |            | [0x000...3b19][ymT1_0_0]           |
 
 <!-- DATA -->
 
 [pmT1_0_0]: https://testnet.starkscan.co/contract/0x04b9f63c40668305ff651677f97424921bcd1b781aafa66d1b4948a87f056d0d
-[mmT1_0_0]: https://testnet.starkscan.co/contract/0x05b0284f48c47bb5ae64af1dc42cf4b60a5d24df8105d01942e5ac4926047d27
+[mmT1_0_0]: https://testnet.starkscan.co/contract/0x0779b599248f986064d340c58f5bae8a996085bb6832852e59003519fb3febfe
 [omT1_0_0]: https://testnet.starkscan.co/contract/0x032f39e989f21b7b2001e99e5d5f0c3a2aa166fc162dba35a2e4bf58da2a80c2
 [ymT1_0_0]: https://testnet.starkscan.co/contract/0x000ca9e8277458d3f0340985d25000987400593e116f1a99c429dd5d00363b19
 
@@ -113,14 +113,14 @@ Protocols deloyed on alpha-goerli
 | Type     | ERC-721    |       ERC-3525 (v2)                |
 |----------|------------|------------------------------------|
 | Project  |            | [0x04b...6d0d][pmT2_0_0] (slot 2)  |
-| Minter   |            | [0x020...e0ae][mmT2_0_0]           |
+| Minter   |            | [0x05c...0bcb][mmT2_0_0]           |
 | Offseter |            | [0x010...436e][omT2_0_0]           |
 | Yielder  |            | [0x06c...dce6][ymT2_0_0]           |
 
 <!-- DATA -->
 
 [pmT2_0_0]: https://testnet.starkscan.co/contract/0x04b9f63c40668305ff651677f97424921bcd1b781aafa66d1b4948a87f056d0d
-[mmT2_0_0]: https://testnet.starkscan.co/contract/0x020a82c335ad8d3f9c03e92ccd98144482613196c79eced0cb62d1d8d78de0ae
+[mmT2_0_0]: https://testnet.starkscan.co/contract/0x05c8021ef35e787868e3f14ef3d77b5e8da126fa9c6e25b18871c41ef8d00bcb
 [omT2_0_0]: https://testnet.starkscan.co/contract/0x0104f98d484dc401ae6ec4c1e82c1f1b6b17f254e0e23586fcfe2b0bf4ba436e
 [ymT2_0_0]: https://testnet.starkscan.co/contract/0x06c2cab90d5d19b3f52809db696262fe4ac72cb8ec697633a6ea217a6d10dce6
 
