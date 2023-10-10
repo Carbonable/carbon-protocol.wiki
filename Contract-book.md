@@ -381,4 +381,8 @@ Protocols deloyed on alpha-goerli
 | Mon Jul 01 2024 00:00:00 GMT+0000 | 1719792000 | 2746197000000 | 25    |
 
 
+## Experimental
+
 CLASS HASH Minter 1 step : 0x017f966247cc0783ef943ece1a5c0336390ba4510999ed28f0201dc6544c1906
+
+Project (slot 1) wihtout any token minted : 0x0787e6f2f37bec95239d18398cd94cd2f978ec449591a05a1638d0c1516cec3e
