@@ -433,6 +433,7 @@ Project (slot 1) wihtout any token minted : 0x0787e6f2f37bec95239d18398cd94cd2f9
 |  1698930000 | 2023-11-02 14:00:00 GMT |            23 |
 |  1702213200 | 2023-12-10 14:00:00 GMT |            21 |
 
+
 ## 2. Las Delicias
 
 | Type     |       ERC-3525 (v2)                  |
