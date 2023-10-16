@@ -380,6 +380,22 @@ Protocols deloyed on alpha-goerli
 | Sat Jul 01 2023 00:00:00 GMT+0000 | 1688169600 | 0             | 25    |
 | Mon Jul 01 2024 00:00:00 GMT+0000 | 1719792000 | 2746197000000 | 25    |
 
+# ISO Production - Testnet
+## 1. Banegas Farm
+
+| Type     |       ERC-3525 (v2)                |
+|----------|------------------------------------|
+| Project  | [0x052...6abb][pmT1_0_0] (slot 1)  |
+| Minter   | [0x061...509b][mmT1_0_0]           |
+| Offseter | [0x031...1b98][omT1_0_0]           |
+| Yielder  | [0x04b...4c0e][ymT1_0_0]           |
+
+<!-- DATA -->
+
+[pmT1_0_0]: https://testnet.starkscan.co/contract/0x052dec7ab6337e136928ab1c6dd8782b0be98d93ebf71c6d1bfd4e4fef806abb
+[mmT1_0_0]: https://testnet.starkscan.co/contract/0x061815c6879278c4a01c3fe3aed19a9864137885eba0aafc806fc0b873da509b
+[omT1_0_0]: https://testnet.starkscan.co/contract/0x0315aa0c8035f7a16f68df2b39178679fab9733b68db9c75dd7e19a09e201b98
+[ymT1_0_0]: https://testnet.starkscan.co/contract/0x04b52c4aec71e88d94abd537eddbdc3b75e6cc8428eeabea060b3e5335794c0e
 
 ## Experimental
 
