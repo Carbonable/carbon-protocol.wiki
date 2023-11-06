@@ -389,19 +389,19 @@ Project (slot 1) wihtout any token minted : 0x0787e6f2f37bec95239d18398cd94cd2f9
 # ISO Production - Testnet
 ## 1. Banegas Farm
 
-| Type     |       ERC-3525 (v2)                |
-|----------|------------------------------------|
-| Project  | [0x052...6abb][pmISO1_0_0] (slot 1)  |
-| Minter   | [0x061...509b][mmISO1_0_0]           |
-| Offseter | [0x031...1b98][omISO1_0_0]           |
-| Yielder  | [0x04b...4c0e][ymISO1_0_0]           |
+| Type     |       ERC-3525 (v2)                                                                        |
+|----------|--------------------------------------------------------------------------------------------|
+| Project  | [0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb][pmISO1_0_0] (slot 1)  |
+| Minter   | [0x06c1c09fe078a34b9d043396fd1d8494bad934bccb545f1302fcb2d6faa3b630][mmISO1_0_0]           |
+| Offseter | [0x008637332b17f5ffe7f21f076389e8a5461f25fbc0049ac0243b4e08591280df][omISO1_0_0]           |
+| Yielder  | [0x00f6019754ab54ea7d806720d17b425c799db5ebb337e4b2d8c1ed71fc35f342][ymISO1_0_0]           |
 
 <!-- DATA -->
 
-[pmISO1_0_0]: https://testnet.starkscan.co/contract/0x052dec7ab6337e136928ab1c6dd8782b0be98d93ebf71c6d1bfd4e4fef806abb
-[mmISO1_0_0]: https://testnet.starkscan.co/contract/0x061815c6879278c4a01c3fe3aed19a9864137885eba0aafc806fc0b873da509b
-[omISO1_0_0]: https://testnet.starkscan.co/contract/0x0315aa0c8035f7a16f68df2b39178679fab9733b68db9c75dd7e19a09e201b98
-[ymISO1_0_0]: https://testnet.starkscan.co/contract/0x04b52c4aec71e88d94abd537eddbdc3b75e6cc8428eeabea060b3e5335794c0e
+[pmISO1_0_0]: https://testnet.starkscan.co/contract/0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb
+[mmISO1_0_0]: https://testnet.starkscan.co/contract/0x06c1c09fe078a34b9d043396fd1d8494bad934bccb545f1302fcb2d6faa3b630
+[omISO1_0_0]: https://testnet.starkscan.co/contract/0x008637332b17f5ffe7f21f076389e8a5461f25fbc0049ac0243b4e08591280df
+[ymISO1_0_0]: https://testnet.starkscan.co/contract/0x00f6019754ab54ea7d806720d17b425c799db5ebb337e4b2d8c1ed71fc35f342
 
 ---
 
@@ -436,19 +436,19 @@ Project (slot 1) wihtout any token minted : 0x0787e6f2f37bec95239d18398cd94cd2f9
 
 ## 2. Las Delicias
 
-| Type     |       ERC-3525 (v2)                  |
-|----------|--------------------------------------|
-| Project  | [0x052...6abb][pmISO2_0_0] (slot 2)  |
-| Minter   | [0x00a...d407][mmISO2_0_0]           |
-| Offseter | [0x010...4043][omISO2_0_0]           |
+| Type     |       ERC-3525 (v2)                                                                        |
+|----------|--------------------------------------------------------------------------------------------|
+| Project  | [0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb][pmISO2_0_0] (slot 2)  |
+| Minter   | [0x04c9c5303f0c0f40cdfd5f5631052288185e37abe3af54de9c37610b423b1b25][mmISO2_0_0]           |
+| Offseter | [0x04f634a74451bc19e4d537326dff7552c225040e9d9c16b26a32466eebdf9688][omISO2_0_0]           |
 | Yielder  | [0x03e...fcae][ymISO2_0_0]           |
 
 <!-- DATA -->
 
-[pmISO2_0_0]: https://testnet.starkscan.co/contract/0x052dec7ab6337e136928ab1c6dd8782b0be98d93ebf71c6d1bfd4e4fef806abb
-[mmISO2_0_0]: https://testnet.starkscan.co/contract/0x00a142e7cb8d1b01c56b1e255619b6d18dd677d4655fcdd734159a0ba363d407
-[omISO2_0_0]: https://testnet.starkscan.co/contract/0x010f496b0f76071823a3fa875b0380d8a9a6927e6c51f427541052b111eb4043
-[ymISO2_0_0]: https://testnet.starkscan.co/contract/0x03e0abdf7092404b10c0a0cc49e2b5305ab10000777eebae5eaee4841b2bfcae
+[pmISO2_0_0]: https://testnet.starkscan.co/contract/0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb
+[mmISO2_0_0]: https://testnet.starkscan.co/contract/0x04c9c5303f0c0f40cdfd5f5631052288185e37abe3af54de9c37610b423b1b25
+[omISO2_0_0]: https://testnet.starkscan.co/contract/0x04f634a74451bc19e4d537326dff7552c225040e9d9c16b26a32466eebdf9688
+[ymISO2_0_0]: https://testnet.starkscan.co/contract/0x0294a90f6bffddb1306f883e31b85b665f2a2fc41307fbedaf49c041018ddfc3
 
 ---
 
