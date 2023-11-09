@@ -441,14 +441,14 @@ Project (slot 1) wihtout any token minted : 0x0787e6f2f37bec95239d18398cd94cd2f9
 | Project  | [0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb][pmISO2_0_0] (slot 2)  |
 | Minter   | [0x04c9c5303f0c0f40cdfd5f5631052288185e37abe3af54de9c37610b423b1b25][mmISO2_0_0]           |
 | Offseter | [0x04f634a74451bc19e4d537326dff7552c225040e9d9c16b26a32466eebdf9688][omISO2_0_0]           |
-| Yielder  | [0x03e...fcae][ymISO2_0_0]           |
+| Yielder  | [0x0370e85e8f315dc352eeef7e7f0f5d70e89c699384cbcb81a11a7089fa87ff66][ymISO2_0_0]           |
 
 <!-- DATA -->
 
 [pmISO2_0_0]: https://testnet.starkscan.co/contract/0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb
 [mmISO2_0_0]: https://testnet.starkscan.co/contract/0x04c9c5303f0c0f40cdfd5f5631052288185e37abe3af54de9c37610b423b1b25
 [omISO2_0_0]: https://testnet.starkscan.co/contract/0x04f634a74451bc19e4d537326dff7552c225040e9d9c16b26a32466eebdf9688
-[ymISO2_0_0]: https://testnet.starkscan.co/contract/0x0294a90f6bffddb1306f883e31b85b665f2a2fc41307fbedaf49c041018ddfc3
+[ymISO2_0_0]: https://testnet.starkscan.co/contract/0x0370e85e8f315dc352eeef7e7f0f5d70e89c699384cbcb81a11a7089fa87ff66
 
 ---
 
