@@ -4,17 +4,24 @@ Protocols deloyed on alpha-mainnet
 
 ## 1. Banegas Farm
 
-| Type     | ERC-721                  | ERC-3525 |
-|----------|--------------------------|----------|
-| Project  | [0x404...025c6][mP1_0_0] |          |
-| Minter   | [0x751...76da4][mM1_0_0] |          |
-| Offseter |                          |          |
-| Yielder  |                          |          |
+| Type     | ERC-721                  | ERC-3525                 |
+|----------|--------------------------|--------------------------|
+| Project  | [0x404...025c6][mP1_0_0] | [0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769][mP1_2_0] |
+| Minter   | [0x751...76da4][mM1_0_0] | [0x065ff26209e5b2089e84488568ca84d7981d95f2ccb77f2f39878c4ab98e96cc][mM1_2_0] |
+| Offseter |                          | [0x04429528b8870d1a0757cb016da6a40410a53bb501c5679383d66119eb8bbd85][mO1_2_0] |
+| Yielder  |                          | [0x01d00962e14dfd789b32e5cb5eddcc8ec3904d8724ac9ae5fbd289254a7a714e][mY1_2_0] |
+| Migrator |                          | [0x009bae24da785585f412dc16282d22fe86473750e5f99e0bda30a78aa262a3b5][mG1_2_0] |
 
 <!-- DATA -->
 
 [mP1_0_0]: https://starkscan.co/contract/0x4047810e4f759336f941a16b6de9d8d2f934e976b9a9431a2964646df9025c6
 [mM1_0_0]: https://starkscan.co/contract/0x751d90d78f315ca518d8bdbb2a87c822279b89200f43d9a367d849632176da4
+
+[mP1_2_0]: https://starkscan.co/contract/0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769
+[mM1_2_0]: https://starkscan.co/contract/0x065ff26209e5b2089e84488568ca84d7981d95f2ccb77f2f39878c4ab98e96cc
+[mO1_2_0]: https://starkscan.co/contract/0x04429528b8870d1a0757cb016da6a40410a53bb501c5679383d66119eb8bbd85
+[mY1_2_0]: https://starkscan.co/contract/0x01d00962e14dfd789b32e5cb5eddcc8ec3904d8724ac9ae5fbd289254a7a714e
+[mG1_2_0]: https://starkscan.co/contract/0x009bae24da785585f412dc16282d22fe86473750e5f99e0bda30a78aa262a3b5
 
 ## 2. Las Delicias
 
