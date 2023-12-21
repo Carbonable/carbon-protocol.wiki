@@ -6,7 +6,7 @@ Protocols deloyed on alpha-mainnet
 
 | Type     | ERC-721                  | ERC-3525                 |
 |----------|--------------------------|--------------------------|
-| Project  | [0x404...025c6][mP1_0_0] | [0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769][mP1_2_0] |
+| Project  | [0x404...025c6][mP1_0_0] | [0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769][mP1_2_0] (slot 1) |
 | Minter   | [0x751...76da4][mM1_0_0] | [0x065ff26209e5b2089e84488568ca84d7981d95f2ccb77f2f39878c4ab98e96cc][mM1_2_0] |
 | Offseter |                          | [0x04429528b8870d1a0757cb016da6a40410a53bb501c5679383d66119eb8bbd85][mO1_2_0] |
 | Yielder  |                          | [0x01d00962e14dfd789b32e5cb5eddcc8ec3904d8724ac9ae5fbd289254a7a714e][mY1_2_0] |
@@ -25,17 +25,24 @@ Protocols deloyed on alpha-mainnet
 
 ## 2. Las Delicias
 
-| Type     | ERC-721                  | ERC-3525 |
-|----------|--------------------------|----------|
-| Project  | [0xebf...6061e][mP2_0_0] |          |
-| Minter   | [0x2f3...f1dff][mM2_0_0] |          |
-| Offseter |                          |          |
-| Yielder  |                          |          |
+| Type     | ERC-721                  | ERC-3525                 |
+|----------|--------------------------|--------------------------|
+| Project  | [0xebf...6061e][mP2_0_0] | [0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769][mP2_2_0] (slot 2) |
+| Minter   | [0x2f3...f1dff][mM2_0_0] | [0x04673097fab74b77264c05982cd1ee6afaa2ee81787851c3cb47a3ab70357212][mM2_2_0] |
+| Offseter |                          | [0x04774636985a87ae06f9eab5d7d25fb75ef8be0e04fe3444b0277bad17465e51][mO2_2_0] |
+| Yielder  |                          | [0x030172515f274abe1a5938108f083fc7da90481933e34458f0352eebea32560d][mY2_2_0] |
+| Migrator |                          | [0x019c624eab3bebbc8a37ed90ee8582a606103792caffc91e9939af027175fa7d][mG2_2_0] |
 
 <!-- DATA -->
 
 [mP2_0_0]: https://starkscan.co/contract/0xebf4bbab9c934fa0212c9358331d4a9543ad66a7e0007d4a720cfa6b56061e
 [mM2_0_0]: https://starkscan.co/contract/0x2f3395e63079818591f240b2fa5fdaef5af7ed81b6783e1ab047259c72f1dff
+
+[mP2_2_0]: https://starkscan.co/contract/0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769
+[mM2_2_0]: https://starkscan.co/contract/0x04673097fab74b77264c05982cd1ee6afaa2ee81787851c3cb47a3ab70357212
+[mO2_2_0]: https://starkscan.co/contract/0x04774636985a87ae06f9eab5d7d25fb75ef8be0e04fe3444b0277bad17465e51
+[mY2_2_0]: https://starkscan.co/contract/0x030172515f274abe1a5938108f083fc7da90481933e34458f0352eebea32560d
+[mG2_2_0]: https://starkscan.co/contract/0x019c624eab3bebbc8a37ed90ee8582a606103792caffc91e9939af027175fa7d
 
 ## 3. Manjarisoa (S)
 
