@@ -8,7 +8,7 @@ Protocols deloyed on alpha-mainnet
 |----------|--------------------------|--------------------------|
 | Project  | [0x404...025c6][mP1_0_0] | [0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769][mP1_2_0] (slot 1) |
 | Minter   | [0x751...76da4][mM1_0_0] | [0x065ff26209e5b2089e84488568ca84d7981d95f2ccb77f2f39878c4ab98e96cc][mM1_2_0] |
-| Offseter |                          | [0x04429528b8870d1a0757cb016da6a40410a53bb501c5679383d66119eb8bbd85][mO1_2_0] |
+| Offseter |                          | [0x0324b531f731100b494e2f978a26b20b5870585dd96d9f1166b43a28ebbb8aba][mO1_2_0] |
 | Yielder  |                          | [0x03d25473be5a6316f351e8f964d0c303357c006f7107779f648d9879b7c6d58a][mY1_2_0] |
 | Migrator |                          | [0x009bae24da785585f412dc16282d22fe86473750e5f99e0bda30a78aa262a3b5][mG1_2_0] |
 
@@ -19,7 +19,7 @@ Protocols deloyed on alpha-mainnet
 
 [mP1_2_0]: https://starkscan.co/contract/0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769
 [mM1_2_0]: https://starkscan.co/contract/0x065ff26209e5b2089e84488568ca84d7981d95f2ccb77f2f39878c4ab98e96cc
-[mO1_2_0]: https://starkscan.co/contract/0x04429528b8870d1a0757cb016da6a40410a53bb501c5679383d66119eb8bbd85
+[mO1_2_0]: https://starkscan.co/contract/0x0324b531f731100b494e2f978a26b20b5870585dd96d9f1166b43a28ebbb8aba
 [mY1_2_0]: https://starkscan.co/contract/0x03d25473be5a6316f351e8f964d0c303357c006f7107779f648d9879b7c6d58a
 [mG1_2_0]: https://starkscan.co/contract/0x009bae24da785585f412dc16282d22fe86473750e5f99e0bda30a78aa262a3b5
 
