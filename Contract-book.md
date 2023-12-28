@@ -30,7 +30,7 @@ Protocols deloyed on alpha-mainnet
 | Project  | [0xebf...6061e][mP2_0_0] | [0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769][mP2_2_0] (slot 2) |
 | Minter   | [0x2f3...f1dff][mM2_0_0] | [0x04673097fab74b77264c05982cd1ee6afaa2ee81787851c3cb47a3ab70357212][mM2_2_0] |
 | Offseter |                          | [0x04774636985a87ae06f9eab5d7d25fb75ef8be0e04fe3444b0277bad17465e51][mO2_2_0] |
-| Yielder  |                          | [0x030172515f274abe1a5938108f083fc7da90481933e34458f0352eebea32560d][mY2_2_0] |
+| Yielder  |                          | [0x00426d4e86913759bcc49b7f992b1fe62e6571e8f8089c23d95fea815dbad471][mY2_2_0] |
 | Migrator |                          | [0x019c624eab3bebbc8a37ed90ee8582a606103792caffc91e9939af027175fa7d][mG2_2_0] |
 
 <!-- DATA -->
@@ -41,7 +41,7 @@ Protocols deloyed on alpha-mainnet
 [mP2_2_0]: https://starkscan.co/contract/0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769
 [mM2_2_0]: https://starkscan.co/contract/0x04673097fab74b77264c05982cd1ee6afaa2ee81787851c3cb47a3ab70357212
 [mO2_2_0]: https://starkscan.co/contract/0x04774636985a87ae06f9eab5d7d25fb75ef8be0e04fe3444b0277bad17465e51
-[mY2_2_0]: https://starkscan.co/contract/0x030172515f274abe1a5938108f083fc7da90481933e34458f0352eebea32560d
+[mY2_2_0]: https://starkscan.co/contract/0x00426d4e86913759bcc49b7f992b1fe62e6571e8f8089c23d95fea815dbad471
 [mG2_2_0]: https://starkscan.co/contract/0x019c624eab3bebbc8a37ed90ee8582a606103792caffc91e9939af027175fa7d
 
 ## 3. Manjarisoa (S)
