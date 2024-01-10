@@ -492,4 +492,21 @@ Project (slot 1) wihtout any token minted : 0x0787e6f2f37bec95239d18398cd94cd2f9
 |  1698930000 | 2023-11-02 14:00:00 GMT |            21 |
 |  1702213200 | 2023-12-10 14:00:00 GMT |            20 |
 
+## 3. Mandjarisoa
+
+| Type     |       ERC-3525 (v2)                                                                        |
+|----------|--------------------------------------------------------------------------------------------|
+| Project  | [0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb][pmISO3_0_0] (slot 3)  |
+| Minter   | [0x0235329fd8c24849169c5240e8d043adbdf45cd91e40a1af22dc6013517cb7a1][mmISO3_0_0]           |
+| Offseter | [0x06d405ad5e6620e1a18ea8f82aed618adf8710af5e9f3d0a86722583bfff725f][omISO3_0_0]           |
+| Yielder  | [0x00939bfcd027026c4706263832201a28e704ed28da568ced5851185005cf93e3][ymISO3_0_0]           |
+
+<!-- DATA -->
+
+[pmISO3_0_0]: https://testnet.starkscan.co/contract/0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb
+[mmISO3_0_0]: https://testnet.starkscan.co/contract/0x0235329fd8c24849169c5240e8d043adbdf45cd91e40a1af22dc6013517cb7a1
+[omISO3_0_0]: https://testnet.starkscan.co/contract/0x06d405ad5e6620e1a18ea8f82aed618adf8710af5e9f3d0a86722583bfff725f
+[ymISO3_0_0]: https://testnet.starkscan.co/contract/0x00939bfcd027026c4706263832201a28e704ed28da568ced5851185005cf93e3
+
+---
 
