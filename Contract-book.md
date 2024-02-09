@@ -44,7 +44,54 @@ Protocols deloyed on alpha-mainnet
 [mY2_2_0]: https://starkscan.co/contract/0x00426d4e86913759bcc49b7f992b1fe62e6571e8f8089c23d95fea815dbad471
 [mG2_2_0]: https://starkscan.co/contract/0x019c624eab3bebbc8a37ed90ee8582a606103792caffc91e9939af027175fa7d
 
-## 3. Manjarisoa (S)
+## 3. Manjarisoa
+
+| Type     | ERC-3525                 |
+|----------|--------------------------|
+| Project  | [0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769][mP3_2_0] (slot 3) |
+| Minter   | [0x0645af9030761e0ecacf0f15876b6cc0720f38ba929b22a76697abc2e5ab4ef2][mM3_2_0] |
+| Offseter | [0x04258037980fcc15083cde324abe1861ac00d4d48b7d60d76b5efd6f57e59e73][mO3_2_0] |
+| Yielder  | [0x03afe61732ed9b226309775ac4705129319729d3bee81da5632146ffd72652ae][mY3_2_0] |
+
+| Type     | ERC-3525                 |
+|----------|--------------------------|
+| Migrator Bronze | [0x071e5717a72c700fafedbe6865ac01164c12a4b6c594681b6e974a4703b82d58][mGb3_2_0] |
+| Project  Bronze | [0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09][mPb3_2_0] |
+| Minter   Bronze | [0x5321d00440218677b1de426679b7e77381dbb846ee1ae54dc084951f99c646][mMb3_2_0]   |
+
+| Type     | ERC-3525                 |
+|----------|--------------------------|
+| Migrator Silver  | [0x0484360110efcb51def976464411461595ec0f22a9f8c3cc8b116c216a46cfcd][mGs3_2_0] |
+| Project  Silver  | [0x06191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21][mPs3_2_0] |
+| Minter   Silver  | [0x03d983ed77d966515c066d49aa35cefffc89231cb33b9593a8964f58eca8ccd8][mMs3_2_0]   |
+
+| Type     | ERC-3525                 |
+|----------|--------------------------|
+| Migrator Gold  | [0x042f9588a598e23dc1c25cf7e9298d6e173dd0e8913642524619678b9dfd3910][mGg3_2_0] |
+| Project  Gold  | [0x061bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e][mPg3_2_0] |
+| Minter   Gold  | [0x06458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1][mMg3_2_0]   |
+
+<!-- DATA -->
+
+[mP3_2_0]: https://starkscan.co/contract/0x0516d0acb6341dcc567e85dc90c8f64e0c33d3daba0a310157d6bba0656c8769
+[mM3_2_0]: https://starkscan.co/contract/0x0645af9030761e0ecacf0f15876b6cc0720f38ba929b22a76697abc2e5ab4ef2
+[mO3_2_0]: https://starkscan.co/contract/0x04258037980fcc15083cde324abe1861ac00d4d48b7d60d76b5efd6f57e59e73
+[mY3_2_0]: https://starkscan.co/contract/0x03afe61732ed9b226309775ac4705129319729d3bee81da5632146ffd72652ae
+
+[mGb3_2_0]: https://starkscan.co/contract/0x071e5717a72c700fafedbe6865ac01164c12a4b6c594681b6e974a4703b82d58
+[mPb3_2_0]: https://starkscan.co/contract/0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09
+[mMb3_2_0]: https://starkscan.co/contract/0x5321d00440218677b1de426679b7e77381dbb846ee1ae54dc084951f99c646
+
+[mGs3_2_0]: https://starkscan.co/contract/0x0484360110efcb51def976464411461595ec0f22a9f8c3cc8b116c216a46cfcd
+[mPs3_2_0]: https://starkscan.co/contract/0x06191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21
+[mMs3_2_0]: https://starkscan.co/contract/0x03d983ed77d966515c066d49aa35cefffc89231cb33b9593a8964f58eca8ccd8
+
+[mGg3_2_0]: https://starkscan.co/contract/0x042f9588a598e23dc1c25cf7e9298d6e173dd0e8913642524619678b9dfd3910
+[mPg3_2_0]: https://starkscan.co/contract/0x061bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e
+[mMg3_2_0]: https://starkscan.co/contract/0x06458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1
+
+
+## 3. NFT Manjarisoa (S)
 
 | Type     | ERC-721                  | ERC-3525 |
 |----------|--------------------------|----------|
@@ -58,7 +105,7 @@ Protocols deloyed on alpha-mainnet
 [mP3_0_0]: https://starkscan.co/contract/0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09
 [mM3_0_0]: https://starkscan.co/contract/0x5321d00440218677b1de426679b7e77381dbb846ee1ae54dc084951f99c646
 
-## 4. Manjarisoa (M)
+## 4.  NFT Manjarisoa (M)
 
 | Type     | ERC-721                  | ERC-3525 |
 |----------|--------------------------|----------|
@@ -72,7 +119,7 @@ Protocols deloyed on alpha-mainnet
 [mP4_0_0]: https://starkscan.co/contract/0x6191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21
 [mM4_0_0]: https://starkscan.co/contract/0x3d983ed77d966515c066d49aa35cefffc89231cb33b9593a8964f58eca8ccd8
 
-## 5. Manjarisoa (L)
+## 5.  NFT Manjarisoa (L)
 
 | Type     | ERC-721                  | ERC-3525 |
 |----------|--------------------------|----------|
@@ -86,7 +133,64 @@ Protocols deloyed on alpha-mainnet
 [mP5_0_0]: https://starkscan.co/contract/0x61bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e
 [mM5_0_0]: https://starkscan.co/contract/0x6458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1
 
-# Protocol Testnet
+---
+
+# ISO Production - Testnet Sepolia
+## 1. Banegas Farm
+
+| Type     |       ERC-3525 (v2)                                                                        |
+|----------|--------------------------------------------------------------------------------------------|
+| Project  | [0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb][spmISO1_0_0] (slot 1)  |
+| Minter   | [0x06c1c09fe078a34b9d043396fd1d8494bad934bccb545f1302fcb2d6faa3b630][smmISO1_0_0]           |
+| Offseter | [0x008637332b17f5ffe7f21f076389e8a5461f25fbc0049ac0243b4e08591280df][somISO1_0_0]           |
+| Yielder  | [0x00f6019754ab54ea7d806720d17b425c799db5ebb337e4b2d8c1ed71fc35f342][symISO1_0_0]           |
+
+<!-- DATA -->
+
+[spmISO1_0_0]: https://sepolia.starkscan.co/contract/0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf
+[smmISO1_0_0]: https://sepolia.starkscan.co/contract/0x02cf1693df4529343fed040fcefe33a50611aa93dd9c399e4baef0f08a82b99d
+[somISO1_0_0]: https://sepolia.starkscan.co/contract/0x029566cc83b15256c6d831f0181fe84c2a3f97fcc8ba1612b2c6584cccc8a0b4
+[symISO1_0_0]: https://sepolia.starkscan.co/contract/0x0442172b3c081a73ed3ccd54dc4f94b66ffc21052a884ecfed1a213684807c64
+
+---
+
+## 2. Las Delicias
+
+| Type     |       ERC-3525 (v2)                                                                         |
+|----------|---------------------------------------------------------------------------------------------|
+| Project  | [0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb][spmISO2_0_0] (slot 2)  |
+| Minter   | [0x04c9c5303f0c0f40cdfd5f5631052288185e37abe3af54de9c37610b423b1b25][smmISO2_0_0]           |
+| Offseter | [0x04f634a74451bc19e4d537326dff7552c225040e9d9c16b26a32466eebdf9688][somISO2_0_0]           |
+| Yielder  | [0x0370e85e8f315dc352eeef7e7f0f5d70e89c699384cbcb81a11a7089fa87ff66][symISO2_0_0]           |
+
+<!-- DATA -->
+
+[spmISO2_0_0]: https://sepolia.starkscan.co/contract/0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf
+[smmISO2_0_0]: https://sepolia.starkscan.co/contract/0x008b787ba1f74450fbf3dbdbf3a628ca4662e9ce7d689e5c428ddef0f01b69d5
+[somISO2_0_0]: https://sepolia.starkscan.co/contract/0x009696715188422bc5d02d085c49ec720160d3e02b22b4c3b014070dcdb45156
+[symISO2_0_0]: https://sepolia.starkscan.co/contract/0x0552b206895281add713cf6c877ab5fea6ab18f32e3f8e0cfc3b5fa5b5ad9183
+
+## 3. Manjarisoa 
+
+| Type     |       ERC-3525 (v2)                                                                         |
+|----------|---------------------------------------------------------------------------------------------|
+| Project  | [0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf][spmISO3_0_0] (slot 3)  |
+| Minter   | [0x05eaf675f3ffa501247bea322c33c8015964eff53492cfcfd2323db7402426ed][smmISO3_0_0]           |
+| Offseter | [0x0712f275abb840285317e138906bd16b874ac331b7a8f79d4d34289a16d89819][somISO3_0_0]           |
+| Yielder  | [0x0168183d4f5bc1e66ad8ff619f36263acf30cf7b6adeecc56f44bac3f2c5ee55][symISO3_0_0]           |
+
+<!-- DATA -->
+
+[spmISO3_0_0]: https://sepolia.starkscan.co/contract/0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf
+[smmISO3_0_0]: https://sepolia.starkscan.co/contract/0x05eaf675f3ffa501247bea322c33c8015964eff53492cfcfd2323db7402426ed
+[somISO3_0_0]: https://sepolia.starkscan.co/contract/0x0712f275abb840285317e138906bd16b874ac331b7a8f79d4d34289a16d89819
+[symISO3_0_0]: https://sepolia.starkscan.co/contract/0x0168183d4f5bc1e66ad8ff619f36263acf30cf7b6adeecc56f44bac3f2c5ee55
+
+---
+
+
+
+# Protocol Testnet - Goerli
 
 Protocols deloyed on alpha-goerli
 
@@ -400,7 +504,7 @@ CLASS HASH Minter 1 step : 0x017f966247cc0783ef943ece1a5c0336390ba4510999ed28f02
 
 Project (slot 1) wihtout any token minted : 0x0787e6f2f37bec95239d18398cd94cd2f978ec449591a05a1638d0c1516cec3e
 
-# ISO Production - Testnet
+# ISO Production - Testnet Goerli
 ## 1. Banegas Farm
 
 | Type     |       ERC-3525 (v2)                                                                        |
@@ -507,6 +611,4 @@ Project (slot 1) wihtout any token minted : 0x0787e6f2f37bec95239d18398cd94cd2f9
 [mmISO3_0_0]: https://testnet.starkscan.co/contract/0x0235329fd8c24849169c5240e8d043adbdf45cd91e40a1af22dc6013517cb7a1
 [omISO3_0_0]: https://testnet.starkscan.co/contract/0x06d405ad5e6620e1a18ea8f82aed618adf8710af5e9f3d0a86722583bfff725f
 [ymISO3_0_0]: https://testnet.starkscan.co/contract/0x00939bfcd027026c4706263832201a28e704ed28da568ced5851185005cf93e3
-
----
 
