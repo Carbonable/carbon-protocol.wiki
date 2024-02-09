@@ -197,6 +197,19 @@ Protocols deloyed on alpha-mainnet
 [somISO3_0_0]: https://sepolia.starkscan.co/contract/0x0712f275abb840285317e138906bd16b874ac331b7a8f79d4d34289a16d89819
 [symISO3_0_0]: https://sepolia.starkscan.co/contract/0x0168183d4f5bc1e66ad8ff619f36263acf30cf7b6adeecc56f44bac3f2c5ee55
 
+
+## 4. Karathuru
+
+| Type     |       ERC-3525 (v2)                                                                         |
+|----------|---------------------------------------------------------------------------------------------|
+| Project  | [0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf][spkISO3_0_0] (slot 4)  |
+| Minter   | [0x01bb54e00035b0a5cb63985fe9d8ebe871380e378b456fef31f1a3b475e2f02b][smkISO3_0_0]           |
+
+<!-- DATA -->
+
+[spkISO3_0_0]: https://sepolia.starkscan.co/contract/0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf
+[smkISO3_0_0]: https://sepolia.starkscan.co/contract/0x01bb54e00035b0a5cb63985fe9d8ebe871380e378b456fef31f1a3b475e2f02b
+
 ---
 
 # ISO Production - Testnet Goerli
