@@ -56,20 +56,20 @@ Protocols deloyed on alpha-mainnet
 | Type     | ERC-3525                 |
 |----------|--------------------------|
 | Migrator Bronze | [0x071e5717a72c700fafedbe6865ac01164c12a4b6c594681b6e974a4703b82d58][mGb3_2_0] |
-| Project  Bronze | [0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09][mPb3_2_0] |
-| Minter   Bronze | [0x5321d00440218677b1de426679b7e77381dbb846ee1ae54dc084951f99c646][mMb3_2_0]   |
+| NFT Project  Bronze | [0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09][mPb3_2_0] |
+| NFT  Minter   Bronze | [0x5321d00440218677b1de426679b7e77381dbb846ee1ae54dc084951f99c646][mMb3_2_0]   |
 
 | Type     | ERC-3525                 |
 |----------|--------------------------|
 | Migrator Silver  | [0x0484360110efcb51def976464411461595ec0f22a9f8c3cc8b116c216a46cfcd][mGs3_2_0] |
-| Project  Silver  | [0x06191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21][mPs3_2_0] |
-| Minter   Silver  | [0x03d983ed77d966515c066d49aa35cefffc89231cb33b9593a8964f58eca8ccd8][mMs3_2_0]   |
+| NFT  Project  Silver  | [0x06191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21][mPs3_2_0] |
+| NFT  Minter   Silver  | [0x03d983ed77d966515c066d49aa35cefffc89231cb33b9593a8964f58eca8ccd8][mMs3_2_0]   |
 
 | Type     | ERC-3525                 |
 |----------|--------------------------|
 | Migrator Gold  | [0x042f9588a598e23dc1c25cf7e9298d6e173dd0e8913642524619678b9dfd3910][mGg3_2_0] |
-| Project  Gold  | [0x061bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e][mPg3_2_0] |
-| Minter   Gold  | [0x06458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1][mMg3_2_0]   |
+| NFT  Project  Gold  | [0x061bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e][mPg3_2_0] |
+| NFT  Minter   Gold  | [0x06458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1][mMg3_2_0]   |
 
 <!-- DATA -->
 
