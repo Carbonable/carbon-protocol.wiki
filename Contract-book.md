@@ -136,6 +136,17 @@ Protocols deloyed on alpha-mainnet
 ---
 
 # ISO Production - Testnet Sepolia
+## Tooling Contract
+
+| Type     |       Address                                                                       |
+|----------|--------------------------------------------------------------------------------------------|
+| ERC 20 - USD Carb  | [0x075b439cc965cea7e5ac09d7cf15043ad8fe15447423a51bbcb789f8ec659d8c][Tool1_0_0]  |
+| Owner | [0x01e2F67d8132831f210E19c5Ee0197aA134308e16F7f284bBa2c72E28FC464D2][Owner1_0_0]           |
+
+
+[Tool1_0_0]: https://sepolia.starkscan.co/contract/0x075b439cc965cea7e5ac09d7cf15043ad8fe15447423a51bbcb789f8ec659d8c
+[Owner1_0_0]: https://sepolia.starkscan.co/contract/0x01e2F67d8132831f210E19c5Ee0197aA134308e16F7f284bBa2c72E28FC464D2
+
 ## 1. Banegas Farm
 
 | Type     |       ERC-3525 (v2)                                                                        |
