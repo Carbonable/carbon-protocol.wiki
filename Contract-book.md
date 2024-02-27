@@ -1,11 +1,8 @@
+# Other Projects on Testnet Goerli
 
----
+Protocols NO iso deployed on Testnet
 
-# Protocol Testnet - Goerli
-
-Protocols deloyed on alpha-goerli
-
-## 1. Banegas Farm
+## 1. Banegas Farm testing
 
 | Type     | ERC-721    |       ERC-3525 (v2)                |
 |----------|------------|------------------------------------|
