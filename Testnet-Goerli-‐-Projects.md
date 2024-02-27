@@ -106,4 +106,16 @@
 [omISO3_0_0]: https://testnet.starkscan.co/contract/0x06d405ad5e6620e1a18ea8f82aed618adf8710af5e9f3d0a86722583bfff725f
 [ymISO3_0_0]: https://testnet.starkscan.co/contract/0x00939bfcd027026c4706263832201a28e704ed28da568ced5851185005cf93e3
 
+## 4. Karathuru
 
+| Type     |       ERC-3525 (v2)                                                                        |
+|----------|--------------------------------------------------------------------------------------------|
+| Project  | [0x014c6533fec6fd168189b49150907db533e8be3a2e69b0657ae4ec6459a94668][pmISO4_0_0] (slot 1)  |
+| Minter   | [0x063d57be1a3758826b8f14e16c852ba8ec4eedf26378050c31ab9a134348cde9][mmISO4_0_0]           |
+| Offseter | [][omISO4_0_0]           |
+| Yielder  | [][ymISO4_0_0]           |
+
+[pmISO4_0_0]: https://testnet.starkscan.co/contract/0x014c6533fec6fd168189b49150907db533e8be3a2e69b0657ae4ec6459a94668
+[mmISO4_0_0]: https://testnet.starkscan.co/contract/0x063d57be1a3758826b8f14e16c852ba8ec4eedf26378050c31ab9a134348cde9
+[omISO4_0_0]: https://testnet.starkscan.co/contract/
+[ymISO4_0_0]: https://testnet.starkscan.co/contract/
