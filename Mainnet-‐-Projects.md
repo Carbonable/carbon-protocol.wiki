@@ -130,3 +130,18 @@ Protocols deloyed on alpha-mainnet
 
 [mP5_0_0]: https://starkscan.co/contract/0x61bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e
 [mM5_0_0]: https://starkscan.co/contract/0x6458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1
+
+
+## 4. Karathuru
+
+| Type     | ERC-3525                 |
+|----------|--------------------------|
+| Project  | [0x05a667adc04676fba78a29371561a0bf91dab25847d5dc4709a93a4cfb5ff293][mPk_0_0] (slot 1) |
+| Minter   | [0x07336c28e621dce9940603fb85136c57a3c46ce22e4ec862eeb0bdb0cd5cc9d9][mMk_0_0] |
+| Offseter | [][] |
+| Yielder  | [][] |
+
+<!-- DATA -->
+
+[mPk_0_0]: https://starkscan.co/contract/0x05a667adc04676fba78a29371561a0bf91dab25847d5dc4709a93a4cfb5ff293
+[mMk_0_0]: https://starkscan.co/contract/0x07336c28e621dce9940603fb85136c57a3c46ce22e4ec862eeb0bdb0cd5cc9d9
