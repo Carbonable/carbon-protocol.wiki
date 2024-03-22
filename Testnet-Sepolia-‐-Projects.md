@@ -44,6 +44,8 @@
 [somISO2_0_0]: https://sepolia.starkscan.co/contract/0x009696715188422bc5d02d085c49ec720160d3e02b22b4c3b014070dcdb45156
 [symISO2_0_0]: https://sepolia.starkscan.co/contract/0x0552b206895281add713cf6c877ab5fea6ab18f32e3f8e0cfc3b5fa5b5ad9183
 
+---
+
 ## 3. Manjarisoa 
 
 | Type     |       ERC-3525 (v2)                                                                         |
@@ -60,6 +62,7 @@
 [somISO3_0_0]: https://sepolia.starkscan.co/contract/0x0712f275abb840285317e138906bd16b874ac331b7a8f79d4d34289a16d89819
 [symISO3_0_0]: https://sepolia.starkscan.co/contract/0x0168183d4f5bc1e66ad8ff619f36263acf30cf7b6adeecc56f44bac3f2c5ee55
 
+---
 
 ## 4. Karathuru
 
