@@ -14,7 +14,7 @@
 
 | Type     |       ERC-3525 (v2)                                                                        |
 |----------|--------------------------------------------------------------------------------------------|
-| Project  | [0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb][spmISO1_0_0] (slot 1)  |
+| Project  | [0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf][spmISO1_0_0] (slot 1)  |
 | Minter   | [0x06c1c09fe078a34b9d043396fd1d8494bad934bccb545f1302fcb2d6faa3b630][smmISO1_0_0]           |
 | Offseter | [0x008637332b17f5ffe7f21f076389e8a5461f25fbc0049ac0243b4e08591280df][somISO1_0_0]           |
 | Yielder  | [0x00f6019754ab54ea7d806720d17b425c799db5ebb337e4b2d8c1ed71fc35f342][symISO1_0_0]           |
@@ -32,7 +32,7 @@
 
 | Type     |       ERC-3525 (v2)                                                                         |
 |----------|---------------------------------------------------------------------------------------------|
-| Project  | [0x02a3115cac541dbface5dc0ab2034c87d91488844d4a3d0e52bae672737085bb][spmISO2_0_0] (slot 2)  |
+| Project  | [0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf][spmISO2_0_0] (slot 2)  |
 | Minter   | [0x04c9c5303f0c0f40cdfd5f5631052288185e37abe3af54de9c37610b423b1b25][smmISO2_0_0]           |
 | Offseter | [0x04f634a74451bc19e4d537326dff7552c225040e9d9c16b26a32466eebdf9688][somISO2_0_0]           |
 | Yielder  | [0x0370e85e8f315dc352eeef7e7f0f5d70e89c699384cbcb81a11a7089fa87ff66][symISO2_0_0]           |
