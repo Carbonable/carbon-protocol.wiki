@@ -90,7 +90,3 @@
 
 [spkPRO1_0_0]: https://sepolia.starkscan.co/contract/0x01b322cf327d0a3d8d174525cde63e8e1a782afabcea353983c86743cc7b7340
 [smkISO3_0_0]: https://sepolia.starkscan.co/contract/
-
-
-
-0x01b322cf327d0a3d8d174525cde63e8e1a782afabcea353983c86743cc7b7340
