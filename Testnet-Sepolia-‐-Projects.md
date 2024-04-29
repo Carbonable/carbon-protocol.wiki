@@ -75,3 +75,22 @@
 
 [spkISO3_0_0]: https://sepolia.starkscan.co/contract/0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf
 [smkISO3_0_0]: https://sepolia.starkscan.co/contract/0x01bb54e00035b0a5cb63985fe9d8ebe871380e378b456fef31f1a3b475e2f02b
+
+
+---
+
+## ISO Production. Karathuru
+
+| Type     |       ERC-3525 (v2)                                                                         |
+|----------|---------------------------------------------------------------------------------------------|
+| Project  | [0x01b322cf327d0a3d8d174525cde63e8e1a782afabcea353983c86743cc7b7340][spkPRO1_0_0] (slot 1)  |
+| Minter   | [][smkPRO1_0_0]           |
+
+<!-- DATA -->
+
+[spkPRO1_0_0]: https://sepolia.starkscan.co/contract/0x01b322cf327d0a3d8d174525cde63e8e1a782afabcea353983c86743cc7b7340
+[smkISO3_0_0]: https://sepolia.starkscan.co/contract/
+
+
+
+0x01b322cf327d0a3d8d174525cde63e8e1a782afabcea353983c86743cc7b7340
