@@ -84,9 +84,9 @@
 | Type     |       ERC-3525 (v2)                                                                         |
 |----------|---------------------------------------------------------------------------------------------|
 | Project  | [0x01b322cf327d0a3d8d174525cde63e8e1a782afabcea353983c86743cc7b7340][spkPRO1_0_0] (slot 1)  |
-| Minter   | [][smkPRO1_0_0]           |
+| Minter   | [0x2e5213d3b3b0e5e647740880b9725f0e42b2c7203e67d2df686e38eabd5d20c][smkPRO1_0_0]           |
 
 <!-- DATA -->
 
 [spkPRO1_0_0]: https://sepolia.starkscan.co/contract/0x01b322cf327d0a3d8d174525cde63e8e1a782afabcea353983c86743cc7b7340
-[smkISO3_0_0]: https://sepolia.starkscan.co/contract/
+[smkISO3_0_0]: https://sepolia.starkscan.co/contract/0x2e5213d3b3b0e5e647740880b9725f0e42b2c7203e67d2df686e38eabd5d20c
