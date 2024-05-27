@@ -21,6 +21,14 @@ Protocols deloyed on alpha-mainnet
 [mY1_2_0]: https://starkscan.co/contract/0x03d25473be5a6316f351e8f964d0c303357c006f7107779f648d9879b7c6d58a
 [mG1_2_0]: https://starkscan.co/contract/0x009bae24da785585f412dc16282d22fe86473750e5f99e0bda30a78aa262a3b5
 
+
+### Banegas Farm Absorption Curve
+
+| Type       | Value                    |
+|------------|--------------------------|
+| Timestamp  | 1667314458 1698850458 1730472858 1762008858 1793544858 1825080858 1856703258 1888239258 1919775258 1951311258 1982933658 2046005658 2109164058 2172236058 2235394458 2266930458 2330002458 2361624858 2393160858 2424696858 2456232858 2487855258 2582463258 2614085658 |
+| Absorption | 0 4719000 12584000 25168000 40898000 64493000 100672000 147862000 202917000 265837000 333476000 478192000 629200000 773916000 915486000 983125000 1108965000 1164020000 1223794000 1280422000 1335477000 1387386000 1528956000 1573000000 |
+
 ## 2. Las Delicias
 
 | Type     | ERC-721                  | ERC-3525                 |
@@ -42,6 +50,13 @@ Protocols deloyed on alpha-mainnet
 [mY2_2_0]: https://starkscan.co/contract/0x00426d4e86913759bcc49b7f992b1fe62e6571e8f8089c23d95fea815dbad471
 [mG2_2_0]: https://starkscan.co/contract/0x019c624eab3bebbc8a37ed90ee8582a606103792caffc91e9939af027175fa7d
 
+### Las Delicias Absorption Curve
+
+| Type       | Value                    |
+|------------|--------------------------|
+| Timestamp  | 1667314458 1698850458 1730472858 1762008858 1793544858 1825080858 1856703258 1888239258 1919775258 1951311258 1982933658 2014469658 2046005658 2077541658 2109164058 2140700058 2172236058 2203772058 2235394458 2266930458 2298466458 |
+| Absorption |  0 54045000 126105000 208974000 317064000 443169000 587289000 742218000 907956000 1088106000 1275462000 1470024000 1686204000 1909590000 2140182000 2377980000 2630190000 2900415000 3152625000 3386820000 3603000000|
+
 ## 3. Manjarisoa
 
 | Type     | ERC-3525                 |
@@ -50,24 +65,6 @@ Protocols deloyed on alpha-mainnet
 | Minter   | [0x0645af9030761e0ecacf0f15876b6cc0720f38ba929b22a76697abc2e5ab4ef2][mM3_2_0] |
 | Offseter | [0x04258037980fcc15083cde324abe1861ac00d4d48b7d60d76b5efd6f57e59e73][mO3_2_0] |
 | Yielder  | [0x03afe61732ed9b226309775ac4705129319729d3bee81da5632146ffd72652ae][mY3_2_0] |
-
-| Type     | ERC-3525                 |
-|----------|--------------------------|
-| Migrator Bronze | [0x071e5717a72c700fafedbe6865ac01164c12a4b6c594681b6e974a4703b82d58][mGb3_2_0] |
-| NFT Project  Bronze | [0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09][mPb3_2_0] |
-| NFT  Minter   Bronze | [0x5321d00440218677b1de426679b7e77381dbb846ee1ae54dc084951f99c646][mMb3_2_0]   |
-
-| Type     | ERC-3525                 |
-|----------|--------------------------|
-| Migrator Silver  | [0x0484360110efcb51def976464411461595ec0f22a9f8c3cc8b116c216a46cfcd][mGs3_2_0] |
-| NFT  Project  Silver  | [0x06191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21][mPs3_2_0] |
-| NFT  Minter   Silver  | [0x03d983ed77d966515c066d49aa35cefffc89231cb33b9593a8964f58eca8ccd8][mMs3_2_0]   |
-
-| Type     | ERC-3525                 |
-|----------|--------------------------|
-| Migrator Gold  | [0x042f9588a598e23dc1c25cf7e9298d6e173dd0e8913642524619678b9dfd3910][mGg3_2_0] |
-| NFT  Project  Gold  | [0x061bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e][mPg3_2_0] |
-| NFT  Minter   Gold  | [0x06458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1][mMg3_2_0]   |
 
 <!-- DATA -->
 
@@ -89,48 +86,29 @@ Protocols deloyed on alpha-mainnet
 [mMg3_2_0]: https://starkscan.co/contract/0x06458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1
 
 
-## 3. NFT Manjarisoa (S)
+| Bronze (S)     | Contract address         |
+|----------------|--------------------------|
+| Migrator       | [0x071e5717a72c700fafedbe6865ac01164c12a4b6c594681b6e974a4703b82d58][mGb3_2_0] |
+| ERC721 Project | [0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09][mPb3_2_0] |
+| ERC721 Minter  | [0x5321d00440218677b1de426679b7e77381dbb846ee1ae54dc084951f99c646][mMb3_2_0]   |
 
-| Type     | ERC-721                  | ERC-3525 |
-|----------|--------------------------|----------|
-| Project  | [0x054...d4f09][mP3_0_0] |          |
-| Minter   | [0x532...9c646][mM3_0_0] |          |
-| Offseter |                          |          |
-| Yielder  |                          |          |
+| Silver (M)     | Contract address         |
+|----------------|--------------------------|
+| Migrator       | [0x0484360110efcb51def976464411461595ec0f22a9f8c3cc8b116c216a46cfcd][mGs3_2_0] |
+| ERC721 Project | [0x06191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21][mPs3_2_0] |
+| ERC721 Minter  | [0x03d983ed77d966515c066d49aa35cefffc89231cb33b9593a8964f58eca8ccd8][mMs3_2_0] |
 
-<!-- DATA -->
+| Gold (L)       | Contract address         |
+|----------------|--------------------------|
+| Migrator       | [0x042f9588a598e23dc1c25cf7e9298d6e173dd0e8913642524619678b9dfd3910][mGg3_2_0] |
+| ERC721 Project | [0x061bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e][mPg3_2_0] |
+| ERC721 Minter  | [0x06458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1][mMg3_2_0] |
 
-[mP3_0_0]: https://starkscan.co/contract/0x0541b5dd5fae206ceccaf4eeb0642e4c04d456c5bc296eab047c9414bdad4f09
-[mM3_0_0]: https://starkscan.co/contract/0x5321d00440218677b1de426679b7e77381dbb846ee1ae54dc084951f99c646
-
-## 4.  NFT Manjarisoa (M)
-
-| Type     | ERC-721                  | ERC-3525 |
-|----------|--------------------------|----------|
-| Project  | [0x619...dce21][mP4_0_0] |          |
-| Minter   | [0x3d9...8ccd8][mM4_0_0] |          |
-| Offseter |                          |          |
-| Yielder  |                          |          |
-
-<!-- DATA -->
-
-[mP4_0_0]: https://starkscan.co/contract/0x6191013bbd6bcf11d69f3d60d20f7aa03439d7011bd511d13122de2275dce21
-[mM4_0_0]: https://starkscan.co/contract/0x3d983ed77d966515c066d49aa35cefffc89231cb33b9593a8964f58eca8ccd8
-
-## 5.  NFT Manjarisoa (L)
-
-| Type     | ERC-721                  | ERC-3525 |
-|----------|--------------------------|----------|
-| Project  | [0x61b...06e8e][mP5_0_0] |          |
-| Minter   | [0x645...ddfb1][mM5_0_0] |          |
-| Offseter |                          |          |
-| Yielder  |                          |          |
-
-<!-- DATA -->
-
-[mP5_0_0]: https://starkscan.co/contract/0x61bcc33b0469cd072ad47813a1efd250fd36a28425d774c31c8f33c87306e8e
-[mM5_0_0]: https://starkscan.co/contract/0x6458bdd463dc9cc8057c586ef5ebd80a6984c5ebcfb7b5271f25dd3d23ddfb1
-
+### Manjarisoa Absoprtion Curve
+| Type     | Value                    |
+|----------|--------------------------|
+| Time (UNIX)  | 1708772400 1740394800 1771930800 1803466800 1835002800 1866625200 1898161200 1929697200 1961233200 1992855600 2024391600 2055927600 2087463600 2119086000 2150622000 2182158000 2213694000 2245316400 2276852400 2308388400 2339924400 |
+| Absorption   | 0 29609535 47991466 88828605 118438140 370922507 623406874 875891241 1128375608 1380859976 2076175721 2771491466 3466807212 4162122957 4857438703 5552754448 6248070193 6943385939 7638701684 8000000000 8000000000 |
 
 ## 4. Karathuru
 
@@ -146,6 +124,7 @@ Protocols deloyed on alpha-mainnet
 [mPk_0_0]: https://starkscan.co/contract/0x05a667adc04676fba78a29371561a0bf91dab25847d5dc4709a93a4cfb5ff293
 [mMk_0_0]: https://starkscan.co/contract/0x07336c28e621dce9940603fb85136c57a3c46ce22e4ec862eeb0bdb0cd5cc9d9
 
+### Karathuru Absoprtion Curve
 | Type     | Value                    |
 |----------|--------------------------|
 | Time (UNIX)  | 1682935200 1735642800 1767178800 1798714800 1830250800 1861873200 1893409200 1924945200 1956481200 1988103600 2019639600 2051175600 2082711600 2114334000 2145870000 2177406000 2208942000 2240564400 2272100400 2303636400 2335172400 2366794800 2398330800 2429866800 2461402800 |
