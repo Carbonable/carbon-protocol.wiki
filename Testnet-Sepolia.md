@@ -15,9 +15,9 @@
 | Type     |       ERC-3525 (v2)                                                                        |
 |----------|--------------------------------------------------------------------------------------------|
 | Project  | [0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf][spmISO1_0_0] (slot 1)  |
-| Minter   | [0x06c1c09fe078a34b9d043396fd1d8494bad934bccb545f1302fcb2d6faa3b630][smmISO1_0_0]           |
-| Offseter | [0x008637332b17f5ffe7f21f076389e8a5461f25fbc0049ac0243b4e08591280df][somISO1_0_0]           |
-| Yielder  | [0x00f6019754ab54ea7d806720d17b425c799db5ebb337e4b2d8c1ed71fc35f342][symISO1_0_0]           |
+| Minter   | [0x02cf1693df4529343fed040fcefe33a50611aa93dd9c399e4baef0f08a82b99d][smmISO1_0_0]           |
+| Offseter | [0x029566cc83b15256c6d831f0181fe84c2a3f97fcc8ba1612b2c6584cccc8a0b4][somISO1_0_0]           |
+| Yielder  | [0x0442172b3c081a73ed3ccd54dc4f94b66ffc21052a884ecfed1a213684807c64][symISO1_0_0]           |
 
 <!-- DATA -->
 
@@ -33,9 +33,9 @@
 | Type     |       ERC-3525 (v2)                                                                         |
 |----------|---------------------------------------------------------------------------------------------|
 | Project  | [0x00130b5a3035eef0470cff2f9a450a7a6856a3c5a4ea3f5b7886c2d03a50d2bf][spmISO2_0_0] (slot 2)  |
-| Minter   | [0x04c9c5303f0c0f40cdfd5f5631052288185e37abe3af54de9c37610b423b1b25][smmISO2_0_0]           |
-| Offseter | [0x04f634a74451bc19e4d537326dff7552c225040e9d9c16b26a32466eebdf9688][somISO2_0_0]           |
-| Yielder  | [0x0370e85e8f315dc352eeef7e7f0f5d70e89c699384cbcb81a11a7089fa87ff66][symISO2_0_0]           |
+| Minter   | [0x008b787ba1f74450fbf3dbdbf3a628ca4662e9ce7d689e5c428ddef0f01b69d5][smmISO2_0_0]           |
+| Offseter | [0x009696715188422bc5d02d085c49ec720160d3e02b22b4c3b014070dcdb45156][somISO2_0_0]           |
+| Yielder  | [0x0552b206895281add713cf6c877ab5fea6ab18f32e3f8e0cfc3b5fa5b5ad9183][symISO2_0_0]           |
 
 <!-- DATA -->
 
@@ -84,9 +84,9 @@
 | Type     |       ERC-3525 (v2)                                                                         |
 |----------|---------------------------------------------------------------------------------------------|
 | Project  | [0x01b322cf327d0a3d8d174525cde63e8e1a782afabcea353983c86743cc7b7340][spkPRO1_0_0] (slot 1)  |
-| Minter   | [0x2e5213d3b3b0e5e647740880b9725f0e42b2c7203e67d2df686e38eabd5d20c][smkPRO1_0_0]            |
+| Minter   | [0x02e5213d3b3b0e5e647740880b9725f0e42b2c7203e67d2df686e38eabd5d20c][smkPRO1_0_0]            |
 
 <!-- DATA -->
 
 [spkPRO1_0_0]: https://sepolia.starkscan.co/contract/0x01b322cf327d0a3d8d174525cde63e8e1a782afabcea353983c86743cc7b7340
-[smkPRO1_0_0]: https://sepolia.starkscan.co/contract/0x2e5213d3b3b0e5e647740880b9725f0e42b2c7203e67d2df686e38eabd5d20c
+[smkPRO1_0_0]: https://sepolia.starkscan.co/contract/0x02e5213d3b3b0e5e647740880b9725f0e42b2c7203e67d2df686e38eabd5d20c
