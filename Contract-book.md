@@ -1,6 +1,6 @@
 # Other Projects on Testnet Goerli
 
-Protocols NO iso deployed on Testnet
+Protocols NO iso deployed on Goerli
 
 ## 1. Banegas Farm testing
 
